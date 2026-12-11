@@ -1,0 +1,10 @@
+requests
+pandas
+numpy
+scipy
+networkx
+plotly
+streamlit
+matplotlib
+jupyter
+pytest
