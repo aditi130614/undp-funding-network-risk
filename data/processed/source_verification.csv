@@ -1,0 +1,21 @@
+dataset,url,status,content_type,size_bytes,checked_at_utc
+donor_index,https://api.open.undp.org/api/donor-index.json,200,application/json,37071606,2026-12-11T06:25:02.874719+00:00
+operating_unit_index,https://api.open.undp.org/api/operating-unit-index.json,404,text/html; charset=utf-8,,2026-12-11T06:25:05.474988+00:00
+region_index,https://api.open.undp.org/api/region-index.json,200,application/json,33777,2026-12-11T06:25:09.481400+00:00
+sdg_index,https://api.open.undp.org/api/sdg-index.json,200,application/json,103998,2026-12-11T06:25:12.319542+00:00
+projects_2010,https://api.open.undp.org/api/project_summary_2010.json,400,application/json,78,2026-12-11T06:25:15.560266+00:00
+projects_2011,https://api.open.undp.org/api/project_summary_2011.json,400,application/json,78,2026-12-11T06:25:16.348556+00:00
+projects_2012,https://api.open.undp.org/api/project_summary_2012.json,200,application/json,2421623,2026-12-11T06:25:20.426675+00:00
+projects_2013,https://api.open.undp.org/api/project_summary_2013.json,200,application/json,2318595,2026-12-11T06:25:21.541673+00:00
+projects_2014,https://api.open.undp.org/api/project_summary_2014.json,200,application/json,2245094,2026-12-11T06:25:22.460223+00:00
+projects_2015,https://api.open.undp.org/api/project_summary_2015.json,200,application/json,4358148,2026-12-11T06:25:23.848577+00:00
+projects_2016,https://api.open.undp.org/api/project_summary_2016.json,200,application/json,4364566,2026-12-11T06:25:25.389476+00:00
+projects_2017,https://api.open.undp.org/api/project_summary_2017.json,200,application/json,4861477,2026-12-11T06:25:26.720174+00:00
+projects_2018,https://api.open.undp.org/api/project_summary_2018.json,200,application/json,4625133,2026-12-11T06:25:28.067357+00:00
+projects_2019,https://api.open.undp.org/api/project_summary_2019.json,200,application/json,4713425,2026-12-11T06:25:29.109703+00:00
+projects_2020,https://api.open.undp.org/api/project_summary_2020.json,200,application/json,5084425,2026-12-11T06:25:30.511465+00:00
+projects_2021,https://api.open.undp.org/api/project_summary_2021.json,200,application/json,5376533,2026-12-11T06:25:31.774358+00:00
+projects_2022,https://api.open.undp.org/api/project_summary_2022.json,200,application/json,5244645,2026-12-11T06:25:33.260393+00:00
+projects_2023,https://api.open.undp.org/api/project_summary_2023.json,200,application/json,7114742,2026-12-11T06:25:34.316308+00:00
+projects_2024,https://api.open.undp.org/api/project_summary_2024.json,200,application/json,7832140,2026-12-11T06:25:35.911242+00:00
+projects_2025,https://api.open.undp.org/api/project_summary_2025.json,200,application/json,8209673,2026-12-11T06:25:37.529693+00:00

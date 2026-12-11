@@ -1,0 +1,4166 @@
+[
+  {
+    "sdg_code": "1",
+    "sdg_name": "No poverty",
+    "color": "e81928",
+    "total_projects": 1080.0,
+    "total_donors": 457.0,
+    "total_budget": 702527738.78,
+    "total_expense": 476909284.4,
+    "percentage": 10.27,
+    "target_details": [
+      {
+        "target_id": "1.1",
+        "description": "By 2030, eradicate extreme poverty for all people everywhere, currently measured as people living on less than $1.25 a day",
+        "sdg_code": "1",
+        "target_budget": 87792180.3816,
+        "target_expense": 56586081.1675,
+        "total_projects": 260,
+        "total_donors": 149
+      },
+      {
+        "target_id": "1.2",
+        "description": "By 2030, reduce at least by half the proportion of men, women and children of all ages living in poverty in all its dimensions according to national definitions",
+        "sdg_code": "1",
+        "target_budget": 103619037.8973,
+        "target_expense": 77961754.2105,
+        "total_projects": 183,
+        "total_donors": 103
+      },
+      {
+        "target_id": "1.3",
+        "description": "Implement nationally appropriate social protection systems and measures for all, including floors, and by 2030 achieve substantial coverage of the poor and the vulnerable",
+        "sdg_code": "1",
+        "target_budget": 108523580.1079,
+        "target_expense": 65927866.5202,
+        "total_projects": 146,
+        "total_donors": 112
+      },
+      {
+        "target_id": "1.4",
+        "description": "By 2030, ensure that all men and women, in particular the poor and the vulnerable, have equal rights to economic resources, as well as access to basic services, ownership and control over land and other forms of property, inheritance, natural resources, appropriate new technology and financial services, including microfinance",
+        "sdg_code": "1",
+        "target_budget": 187129472.836,
+        "target_expense": 116776316.5752,
+        "total_projects": 371,
+        "total_donors": 224
+      },
+      {
+        "target_id": "1.5",
+        "description": "By 2030, build the resilience of the poor and those in vulnerable situations and reduce their exposure and vulnerability to climate-related extreme events and other economic, social and environmental shocks and disasters",
+        "sdg_code": "1",
+        "target_budget": 95342379.1027,
+        "target_expense": 60308955.57,
+        "total_projects": 284,
+        "total_donors": 129
+      },
+      {
+        "target_id": "1.a",
+        "description": "Ensure significant mobilization of resources from a variety of sources, including through enhanced development cooperation, in order to provide adequate and predictable means for developing countries, in particular least developed countries, to implement programmes and policies to end poverty in all its dimensions",
+        "sdg_code": "1",
+        "target_budget": 108791750.8827,
+        "target_expense": 93252996.5794,
+        "total_projects": 143,
+        "total_donors": 146
+      },
+      {
+        "target_id": "1.b",
+        "description": "Create sound policy frameworks at the national, regional and international levels, based on pro-poor and gender-sensitive development strategies, to support accelerated investment in poverty eradication actions",
+        "sdg_code": "1",
+        "target_budget": 11329337.5732,
+        "target_expense": 6095313.7784,
+        "total_projects": 56,
+        "total_donors": 50
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "1",
+        "short_name": "GUA",
+        "org_name": "GOVERNMENT OF GUATEMALA",
+        "total_budget": 1204113080.0,
+        "total_expense": 812911395.0
+      },
+      {
+        "sdg_code": "1",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 818489158.0,
+        "total_expense": 604124441.0
+      },
+      {
+        "sdg_code": "1",
+        "short_name": "GOB",
+        "org_name": "ARG-GOBIERNO",
+        "total_budget": 593336130.0,
+        "total_expense": 341522024.0
+      },
+      {
+        "sdg_code": "1",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 563202800.0,
+        "total_expense": 340158720.0
+      },
+      {
+        "sdg_code": "1",
+        "short_name": "GCF",
+        "org_name": "GREEN CLIMATE FUND",
+        "total_budget": 532876448.0,
+        "total_expense": 281451161.0
+      },
+      {
+        "sdg_code": "1",
+        "short_name": "ZAI",
+        "org_name": "GOVERNMENT OF DEM REPUBLIC OF THE CONGO",
+        "total_budget": 427370100.0,
+        "total_expense": 51759927.0
+      },
+      {
+        "sdg_code": "1",
+        "short_name": "KFW",
+        "org_name": "KREDITANSTALT FUR WIEDERAUFBAU",
+        "total_budget": 389636075.0,
+        "total_expense": 300027081.0
+      },
+      {
+        "sdg_code": "1",
+        "short_name": "IDA",
+        "org_name": "Intl Dev Association (IDA)",
+        "total_budget": 244526731.0,
+        "total_expense": 148673863.0
+      },
+      {
+        "sdg_code": "1",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 242842712.0,
+        "total_expense": 112087122.0
+      },
+      {
+        "sdg_code": "1",
+        "short_name": "GFATM",
+        "org_name": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+        "total_budget": 217055496.0,
+        "total_expense": 230836173.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "1",
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "total_budget": 1215736015.0,
+        "total_expense": 817910580.0
+      },
+      {
+        "sdg_code": "1",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 593336130.0,
+        "total_expense": 341522024.0
+      },
+      {
+        "sdg_code": "1",
+        "name": "Democratic Republic of Congo",
+        "iso3": "COD",
+        "total_budget": 507611486.0,
+        "total_expense": 104353921.0
+      },
+      {
+        "sdg_code": "1",
+        "name": "Egypt",
+        "iso3": "EGY",
+        "total_budget": 448209383.0,
+        "total_expense": 214065666.0
+      },
+      {
+        "sdg_code": "1",
+        "name": "Brazil",
+        "iso3": "BRA",
+        "total_budget": 420209639.0,
+        "total_expense": 267626365.0
+      },
+      {
+        "sdg_code": "1",
+        "name": "Sudan, Republic of the",
+        "iso3": "SDN",
+        "total_budget": 369127330.0,
+        "total_expense": 174699720.0
+      },
+      {
+        "sdg_code": "1",
+        "name": "Regional Center - Addis Ababa",
+        "iso3": "R12",
+        "total_budget": 361278876.0,
+        "total_expense": 275807701.0
+      },
+      {
+        "sdg_code": "1",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 312210144.0,
+        "total_expense": 184677858.0
+      },
+      {
+        "sdg_code": "1",
+        "name": "Zimbabwe",
+        "iso3": "ZWE",
+        "total_budget": 281345863.0,
+        "total_expense": 220547221.0
+      },
+      {
+        "sdg_code": "1",
+        "name": "Chad",
+        "iso3": "TCD",
+        "total_budget": 269885145.0,
+        "total_expense": 237842201.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "10",
+    "sdg_name": "Reduced inequalities",
+    "color": "dd1479",
+    "total_projects": 430.0,
+    "total_donors": 264.0,
+    "total_budget": 216196591.66,
+    "total_expense": 96354198.66,
+    "percentage": 3.16,
+    "target_details": [
+      {
+        "target_id": "10.1",
+        "description": "By 2030, progressively achieve and sustain income growth of the bottom 40 per cent of the population at a rate higher than the national average",
+        "sdg_code": "10",
+        "target_budget": 10191471.6443,
+        "target_expense": 4668006.938,
+        "total_projects": 52,
+        "total_donors": 46
+      },
+      {
+        "target_id": "10.2",
+        "description": "By 2030, empower and promote the social, economic and political inclusion of all, irrespective of age, sex, disability, race, ethnicity, origin, religion or economic or other status",
+        "sdg_code": "10",
+        "target_budget": 134914127.0547,
+        "target_expense": 56067448.0444,
+        "total_projects": 249,
+        "total_donors": 192
+      },
+      {
+        "target_id": "10.3",
+        "description": "Ensure equal opportunity and reduce inequalities of outcome, including by eliminating discriminatory laws, policies and practices and promoting appropriate legislation, policies and action in this regard",
+        "sdg_code": "10",
+        "target_budget": 33592123.0905,
+        "target_expense": 18148053.8899,
+        "total_projects": 95,
+        "total_donors": 87
+      },
+      {
+        "target_id": "10.4",
+        "description": "Adopt policies, especially fiscal, wage and social protection policies, and progressively achieve greater equality",
+        "sdg_code": "10",
+        "target_budget": 15823344.3741,
+        "target_expense": 3591133.0295,
+        "total_projects": 28,
+        "total_donors": 34
+      },
+      {
+        "target_id": "10.5",
+        "description": "Improve the regulation and monitoring of global financial markets and institutions and strengthen the implementation of such regulations",
+        "sdg_code": "10",
+        "target_budget": 10011034.5354,
+        "target_expense": 7306517.8772,
+        "total_projects": 10,
+        "total_donors": 13
+      },
+      {
+        "target_id": "10.6",
+        "description": "Ensure enhanced representation and voice for developing countries in decision-making in global international economic and financial institutions in order to deliver more effective, credible, accountable and legitimate institutions",
+        "sdg_code": "10",
+        "target_budget": 1788378.5428,
+        "target_expense": 1329163.7284,
+        "total_projects": 10,
+        "total_donors": 11
+      },
+      {
+        "target_id": "10.7",
+        "description": "Facilitate orderly, safe, regular and responsible migration and mobility of people, including through the implementation of planned and well-managed migration policies",
+        "sdg_code": "10",
+        "target_budget": 4309110.4961,
+        "target_expense": 1292821.16,
+        "total_projects": 14,
+        "total_donors": 14
+      },
+      {
+        "target_id": "10.a",
+        "description": "Implement the principle of special and differential treatment for developing countries, in particular least developed countries, in accordance with World Trade Organization agreements",
+        "sdg_code": "10",
+        "target_budget": 100329.9342,
+        "target_expense": 104365.7804,
+        "total_projects": 5,
+        "total_donors": 5
+      },
+      {
+        "target_id": "10.b",
+        "description": "Encourage official development assistance and financial flows, including foreign direct investment, to States where the need is greatest, in particular least developed countries, African countries, small island developing States and landlocked developing countries, in accordance with their national plans and programmes",
+        "sdg_code": "10",
+        "target_budget": 4944801.25,
+        "target_expense": 3547286.7135,
+        "total_projects": 5,
+        "total_donors": 4
+      },
+      {
+        "target_id": "10.c",
+        "description": "By 2030, reduce to less than 3 per cent the transaction costs of migrant remittances and eliminate remittance corridors with costs higher than 5 per cent",
+        "sdg_code": "10",
+        "target_budget": 521870.7427,
+        "target_expense": 299401.5005,
+        "total_projects": 3,
+        "total_donors": 7
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "10",
+        "short_name": "GOB",
+        "org_name": "ARG-GOBIERNO",
+        "total_budget": 288971008.0,
+        "total_expense": 30475535.0
+      },
+      {
+        "sdg_code": "10",
+        "short_name": "ZAI",
+        "org_name": "GOVERNMENT OF DEM REPUBLIC OF THE CONGO",
+        "total_budget": 280913400.0,
+        "total_expense": 32256010.0
+      },
+      {
+        "sdg_code": "10",
+        "short_name": "GOVT",
+        "org_name": "PAN-GOVERNMENT",
+        "total_budget": 203675403.0,
+        "total_expense": 75640050.0
+      },
+      {
+        "sdg_code": "10",
+        "short_name": "Serbia",
+        "org_name": "Government of Serbia",
+        "total_budget": 187209497.0,
+        "total_expense": 116552032.0
+      },
+      {
+        "sdg_code": "10",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 178032804.0,
+        "total_expense": 133878812.0
+      },
+      {
+        "sdg_code": "10",
+        "short_name": "MOR",
+        "org_name": "GOVERNMENT OF MOROCCO",
+        "total_budget": 153515409.0,
+        "total_expense": 105386994.0
+      },
+      {
+        "sdg_code": "10",
+        "short_name": "GUA",
+        "org_name": "GOVERNMENT OF GUATEMALA",
+        "total_budget": 120000000.0,
+        "total_expense": 81350040.0
+      },
+      {
+        "sdg_code": "10",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 108821920.0,
+        "total_expense": 67421994.0
+      },
+      {
+        "sdg_code": "10",
+        "short_name": "GFATM",
+        "org_name": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+        "total_budget": 74715745.0,
+        "total_expense": 49912863.0
+      },
+      {
+        "sdg_code": "10",
+        "short_name": "DEN",
+        "org_name": "GOVERNMENT OF DENMARK",
+        "total_budget": 65216980.0,
+        "total_expense": 18182256.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "10",
+        "name": "Democratic Republic of Congo",
+        "iso3": "COD",
+        "total_budget": 308846653.0,
+        "total_expense": 53297227.0
+      },
+      {
+        "sdg_code": "10",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 288971008.0,
+        "total_expense": 30475535.0
+      },
+      {
+        "sdg_code": "10",
+        "name": "Panama",
+        "iso3": "PAN",
+        "total_budget": 205975280.0,
+        "total_expense": 76047673.0
+      },
+      {
+        "sdg_code": "10",
+        "name": "Serbia",
+        "iso3": "SRB",
+        "total_budget": 205519403.0,
+        "total_expense": 124217548.0
+      },
+      {
+        "sdg_code": "10",
+        "name": "Morocco",
+        "iso3": "MAR",
+        "total_budget": 156159177.0,
+        "total_expense": 106917258.0
+      },
+      {
+        "sdg_code": "10",
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "total_budget": 120577476.0,
+        "total_expense": 81601796.0
+      },
+      {
+        "sdg_code": "10",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 82783559.0,
+        "total_expense": 58237715.0
+      },
+      {
+        "sdg_code": "10",
+        "name": "Colombia",
+        "iso3": "COL",
+        "total_budget": 78611938.0,
+        "total_expense": 42782909.0
+      },
+      {
+        "sdg_code": "10",
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "total_budget": 72491594.0,
+        "total_expense": 22575286.0
+      },
+      {
+        "sdg_code": "10",
+        "name": "Venezuela",
+        "iso3": "VEN",
+        "total_budget": 52181501.0,
+        "total_expense": 40918711.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "11",
+    "sdg_name": "Sustainable cities and communities",
+    "color": "f89222",
+    "total_projects": 410.0,
+    "total_donors": 218.0,
+    "total_budget": 364896250.78,
+    "total_expense": 238917181.91,
+    "percentage": 5.34,
+    "target_details": [
+      {
+        "target_id": "11.1",
+        "description": "By 2030, ensure access for all to adequate, safe and affordable housing and basic services and upgrade slums",
+        "sdg_code": "11",
+        "target_budget": 37573967.6902,
+        "target_expense": 20296568.8093,
+        "total_projects": 49,
+        "total_donors": 42
+      },
+      {
+        "target_id": "11.2",
+        "description": "By 2030, provide access to safe, affordable, accessible and sustainable transport systems for all, improving road safety, notably by expanding public transport, with special attention to the needs of those in vulnerable situations, women, children, persons with disabilities and older persons",
+        "sdg_code": "11",
+        "target_budget": 31648837.3259,
+        "target_expense": 19530883.1029,
+        "total_projects": 35,
+        "total_donors": 35
+      },
+      {
+        "target_id": "11.3",
+        "description": "By 2030, enhance inclusive and sustainable urbanization and capacity for participatory, integrated and sustainable human settlement planning and management in all countries",
+        "sdg_code": "11",
+        "target_budget": 101312617.9886,
+        "target_expense": 61295686.2465,
+        "total_projects": 79,
+        "total_donors": 59
+      },
+      {
+        "target_id": "11.4",
+        "description": "Strengthen efforts to protect and safeguard the world’s cultural and natural heritage",
+        "sdg_code": "11",
+        "target_budget": 18518433.9136,
+        "target_expense": 6446244.2592,
+        "total_projects": 27,
+        "total_donors": 33
+      },
+      {
+        "target_id": "11.5",
+        "description": "By 2030, significantly reduce the number of deaths and the number of people affected and substantially decrease the direct economic losses relative to global gross domestic product caused by disasters, including water-related disasters, with a focus on protecting the poor and people in vulnerable situations",
+        "sdg_code": "11",
+        "target_budget": 26898572.9816,
+        "target_expense": 16136736.057,
+        "total_projects": 85,
+        "total_donors": 65
+      },
+      {
+        "target_id": "11.6",
+        "description": "By 2030, reduce the adverse per capita environmental impact of cities, including by paying special attention to air quality and municipal and other waste management",
+        "sdg_code": "11",
+        "target_budget": 26805567.849,
+        "target_expense": 16734404.5295,
+        "total_projects": 67,
+        "total_donors": 51
+      },
+      {
+        "target_id": "11.7",
+        "description": "By 2030, provide universal access to safe, inclusive and accessible, green and public spaces, in particular for women and children, older persons and persons with disabilities",
+        "sdg_code": "11",
+        "target_budget": 7334335.4613,
+        "target_expense": 2758576.7821,
+        "total_projects": 21,
+        "total_donors": 26
+      },
+      {
+        "target_id": "11.a",
+        "description": "Support positive economic, social and environmental links between urban, peri-urban and rural areas by strengthening national and regional development planning",
+        "sdg_code": "11",
+        "target_budget": 89759531.5177,
+        "target_expense": 81283339.6726,
+        "total_projects": 56,
+        "total_donors": 48
+      },
+      {
+        "target_id": "11.b",
+        "description": "By 2020, substantially increase the number of cities and human settlements adopting and implementing integrated policies and plans towards inclusion, resource efficiency, mitigation and adaptation to climate change, resilience to disasters, and develop and implement, in line with the Sendai Framework for Disaster Risk Reduction 2015-2030, holistic disaster risk management at all levels",
+        "sdg_code": "11",
+        "target_budget": 20076487.1293,
+        "target_expense": 11922989.3998,
+        "total_projects": 74,
+        "total_donors": 62
+      },
+      {
+        "target_id": "11.c",
+        "description": "Support least developed countries, including through financial and technical assistance, in building sustainable and resilient buildings utilizing local materials",
+        "sdg_code": "11",
+        "target_budget": 4967898.9235,
+        "target_expense": 2511753.0468,
+        "total_projects": 9,
+        "total_donors": 14
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "11",
+        "short_name": "GOB",
+        "org_name": "ARG-GOBIERNO",
+        "total_budget": 1566530198.0,
+        "total_expense": 894267868.0
+      },
+      {
+        "sdg_code": "11",
+        "short_name": "GUA",
+        "org_name": "GOVERNMENT OF GUATEMALA",
+        "total_budget": 740550000.0,
+        "total_expense": 489127305.0
+      },
+      {
+        "sdg_code": "11",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 406752131.0,
+        "total_expense": 276676968.0
+      },
+      {
+        "sdg_code": "11",
+        "short_name": "Serbia",
+        "org_name": "Government of Serbia",
+        "total_budget": 188037698.0,
+        "total_expense": 115200334.0
+      },
+      {
+        "sdg_code": "11",
+        "short_name": "GCF",
+        "org_name": "GREEN CLIMATE FUND",
+        "total_budget": 171018555.0,
+        "total_expense": 114587482.0
+      },
+      {
+        "sdg_code": "11",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 140877951.0,
+        "total_expense": 128889600.0
+      },
+      {
+        "sdg_code": "11",
+        "short_name": "JPN",
+        "org_name": "GOVERNMENT OF JAPAN",
+        "total_budget": 133369272.0,
+        "total_expense": 85282269.0
+      },
+      {
+        "sdg_code": "11",
+        "short_name": "URU-MVOT",
+        "org_name": "URU-Min Vivienda O Territorial",
+        "total_budget": 116355328.0,
+        "total_expense": 109600004.0
+      },
+      {
+        "sdg_code": "11",
+        "short_name": "GAB",
+        "org_name": "GOVERNMENT OF GABON",
+        "total_budget": 115138178.0,
+        "total_expense": 31179182.0
+      },
+      {
+        "sdg_code": "11",
+        "short_name": "KFW",
+        "org_name": "KREDITANSTALT FUR WIEDERAUFBAU",
+        "total_budget": 107380232.0,
+        "total_expense": 68647928.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "11",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 1566530198.0,
+        "total_expense": 894272656.0
+      },
+      {
+        "sdg_code": "11",
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "total_budget": 743929980.0,
+        "total_expense": 490746145.0
+      },
+      {
+        "sdg_code": "11",
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "total_budget": 257205415.0,
+        "total_expense": 139963198.0
+      },
+      {
+        "sdg_code": "11",
+        "name": "Serbia",
+        "iso3": "SRB",
+        "total_budget": 199816007.0,
+        "total_expense": 119422242.0
+      },
+      {
+        "sdg_code": "11",
+        "name": "Uruguay",
+        "iso3": "URY",
+        "total_budget": 179950141.0,
+        "total_expense": 153836791.0
+      },
+      {
+        "sdg_code": "11",
+        "name": "Prog for Palestinian People",
+        "iso3": "PAL",
+        "total_budget": 171801733.0,
+        "total_expense": 121182327.0
+      },
+      {
+        "sdg_code": "11",
+        "name": "Crisis Bureau",
+        "iso3": "H71",
+        "total_budget": 124671584.0,
+        "total_expense": 133311113.0
+      },
+      {
+        "sdg_code": "11",
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "total_budget": 121334451.0,
+        "total_expense": 86450932.0
+      },
+      {
+        "sdg_code": "11",
+        "name": "Gabon",
+        "iso3": "GAB",
+        "total_budget": 121059731.0,
+        "total_expense": 36377249.0
+      },
+      {
+        "sdg_code": "11",
+        "name": "Syria",
+        "iso3": "SYR",
+        "total_budget": 102135168.0,
+        "total_expense": 42800407.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "12",
+    "sdg_name": "Responsible consumption and production",
+    "color": "c98226",
+    "total_projects": 397.0,
+    "total_donors": 143.0,
+    "total_budget": 106966236.56,
+    "total_expense": 51558951.28,
+    "percentage": 1.56,
+    "target_details": [
+      {
+        "target_id": "12.1",
+        "description": "Implement the 10-Year Framework of Programmes on Sustainable Consumption and Production Patterns, all countries taking action, with developed countries taking the lead, taking into account the development and capabilities of developing countries",
+        "sdg_code": "12",
+        "target_budget": 4414925.1851,
+        "target_expense": 2889382.0565,
+        "total_projects": 13,
+        "total_donors": 22
+      },
+      {
+        "target_id": "12.2",
+        "description": "By 2030, achieve the sustainable management and efficient use of natural resources",
+        "sdg_code": "12",
+        "target_budget": 24563374.6552,
+        "target_expense": 13806086.4004,
+        "total_projects": 122,
+        "total_donors": 57
+      },
+      {
+        "target_id": "12.3",
+        "description": "By 2030, halve per capita global food waste at the retail and consumer levels and reduce food losses along production and supply chains, including post-harvest losses",
+        "sdg_code": "12",
+        "target_budget": 200457.2865,
+        "target_expense": 171720.392,
+        "total_projects": 7,
+        "total_donors": 13
+      },
+      {
+        "target_id": "12.4",
+        "description": "By 2020, achieve the environmentally sound management of chemicals and all wastes throughout their life cycle, in accordance with agreed international frameworks, and significantly reduce their release to air, water and soil in order to minimize their adverse impacts on human health and the environment",
+        "sdg_code": "12",
+        "target_budget": 39258370.8895,
+        "target_expense": 13559682.8599,
+        "total_projects": 135,
+        "total_donors": 56
+      },
+      {
+        "target_id": "12.5",
+        "description": "By 2030, substantially reduce waste generation through prevention, reduction, recycling and reuse",
+        "sdg_code": "12",
+        "target_budget": 19446579.4169,
+        "target_expense": 8889439.9939,
+        "total_projects": 80,
+        "total_donors": 51
+      },
+      {
+        "target_id": "12.6",
+        "description": "Encourage companies, especially large and transnational companies, to adopt sustainable practices and to integrate sustainability information into their reporting cycle",
+        "sdg_code": "12",
+        "target_budget": 4199521.1242,
+        "target_expense": 2623962.6099,
+        "total_projects": 26,
+        "total_donors": 23
+      },
+      {
+        "target_id": "12.7",
+        "description": "Promote public procurement practices that are sustainable, in accordance with national policies and priorities",
+        "sdg_code": "12",
+        "target_budget": 4807647.794,
+        "target_expense": 3588452.7457,
+        "total_projects": 15,
+        "total_donors": 15
+      },
+      {
+        "target_id": "12.8",
+        "description": "By 2030, ensure that people everywhere have the relevant information and awareness for sustainable development and lifestyles in harmony with nature",
+        "sdg_code": "12",
+        "target_budget": 6017776.4602,
+        "target_expense": 3072366.2631,
+        "total_projects": 18,
+        "total_donors": 13
+      },
+      {
+        "target_id": "12.a",
+        "description": "Support developing countries to strengthen their scientific and technological capacity to move towards more sustainable patterns of consumption and production",
+        "sdg_code": "12",
+        "target_budget": 3063914.074,
+        "target_expense": 1345510.3576,
+        "total_projects": 42,
+        "total_donors": 11
+      },
+      {
+        "target_id": "12.b",
+        "description": "Develop and implement tools to monitor sustainable development impacts for sustainable tourism that creates jobs and promotes local culture and products",
+        "sdg_code": "12",
+        "target_budget": 979950.6205,
+        "target_expense": 911621.5524,
+        "total_projects": 9,
+        "total_donors": 9
+      },
+      {
+        "target_id": "12.c",
+        "description": "Rationalize inefficient fossil-fuel subsidies that encourage wasteful consumption by removing market distortions, in accordance with national circumstances, including by restructuring taxation and phasing out those harmful subsidies, where they exist, to reflect their environmental impacts, taking fully into account the specific needs and conditions of developing countries and minimizing the possible adverse impacts on their development in a manner that protects the poor and the affected communities",
+        "sdg_code": "12",
+        "target_budget": 13719.0516,
+        "target_expense": 700726.047,
+        "total_projects": 3,
+        "total_donors": 4
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "12",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 393847047.0,
+        "total_expense": 165396954.0
+      },
+      {
+        "sdg_code": "12",
+        "short_name": "MPU",
+        "org_name": "MONTREAL PROTOCOL",
+        "total_budget": 115905726.0,
+        "total_expense": 63453050.0
+      },
+      {
+        "sdg_code": "12",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 90584502.0,
+        "total_expense": 64984667.0
+      },
+      {
+        "sdg_code": "12",
+        "short_name": "GOB",
+        "org_name": "ARG-GOBIERNO",
+        "total_budget": 63112485.0,
+        "total_expense": 16009535.0
+      },
+      {
+        "sdg_code": "12",
+        "short_name": "GCF",
+        "org_name": "GREEN CLIMATE FUND",
+        "total_budget": 61940582.0,
+        "total_expense": 58689501.0
+      },
+      {
+        "sdg_code": "12",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 29437040.0,
+        "total_expense": 31002360.0
+      },
+      {
+        "sdg_code": "12",
+        "short_name": "SECO",
+        "org_name": "State Secretariat for Eco Aff",
+        "total_budget": 26587728.0,
+        "total_expense": 23670984.0
+      },
+      {
+        "sdg_code": "12",
+        "short_name": "JPN",
+        "org_name": "GOVERNMENT OF JAPAN",
+        "total_budget": 25676309.0,
+        "total_expense": 13599154.0
+      },
+      {
+        "sdg_code": "12",
+        "short_name": "KFW",
+        "org_name": "KREDITANSTALT FUR WIEDERAUFBAU",
+        "total_budget": 20544120.0,
+        "total_expense": 22882620.0
+      },
+      {
+        "sdg_code": "12",
+        "short_name": "BRA-AEB",
+        "org_name": "BR-Agencia Espacial Brasileira",
+        "total_budget": 19180860.0,
+        "total_expense": 14816544.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "12",
+        "name": "China",
+        "iso3": "CHN",
+        "total_budget": 110123541.0,
+        "total_expense": 51889503.0
+      },
+      {
+        "sdg_code": "12",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 86144536.0,
+        "total_expense": 21324159.0
+      },
+      {
+        "sdg_code": "12",
+        "name": "Colombia",
+        "iso3": "COL",
+        "total_budget": 70610446.0,
+        "total_expense": 54346759.0
+      },
+      {
+        "sdg_code": "12",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 70609904.0,
+        "total_expense": 51096585.0
+      },
+      {
+        "sdg_code": "12",
+        "name": "Moldova, Republic of",
+        "iso3": "MDA",
+        "total_budget": 57872748.0,
+        "total_expense": 39412208.0
+      },
+      {
+        "sdg_code": "12",
+        "name": "Serbia",
+        "iso3": "SRB",
+        "total_budget": 56761938.0,
+        "total_expense": 41554929.0
+      },
+      {
+        "sdg_code": "12",
+        "name": "Brazil",
+        "iso3": "BRA",
+        "total_budget": 47266277.0,
+        "total_expense": 25383878.0
+      },
+      {
+        "sdg_code": "12",
+        "name": "Uruguay",
+        "iso3": "URY",
+        "total_budget": 38174962.0,
+        "total_expense": 29051348.0
+      },
+      {
+        "sdg_code": "12",
+        "name": "Suriname",
+        "iso3": "SUR",
+        "total_budget": 38169389.0,
+        "total_expense": 23322305.0
+      },
+      {
+        "sdg_code": "12",
+        "name": "Syria",
+        "iso3": "SYR",
+        "total_budget": 35777180.0,
+        "total_expense": 9335972.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "13",
+    "sdg_name": "Climate action",
+    "color": "3f6b36",
+    "total_projects": 1286.0,
+    "total_donors": 303.0,
+    "total_budget": 551616680.82,
+    "total_expense": 298389170.92,
+    "percentage": 8.07,
+    "target_details": [
+      {
+        "target_id": "13.1",
+        "description": "Strengthen resilience and adaptive capacity to climate-related hazards and natural disasters in all countries",
+        "sdg_code": "13",
+        "target_budget": 190523916.844,
+        "target_expense": 107492929.679,
+        "total_projects": 561,
+        "total_donors": 210
+      },
+      {
+        "target_id": "13.2",
+        "description": "Integrate climate change measures into national policies, strategies and planning",
+        "sdg_code": "13",
+        "target_budget": 226747940.6905,
+        "target_expense": 118655273.5634,
+        "total_projects": 717,
+        "total_donors": 195
+      },
+      {
+        "target_id": "13.3",
+        "description": "Improve education, awareness-raising and human and institutional capacity on climate change mitigation, adaptation, impact reduction and early warning",
+        "sdg_code": "13",
+        "target_budget": 70147640.608,
+        "target_expense": 36371788.7107,
+        "total_projects": 278,
+        "total_donors": 110
+      },
+      {
+        "target_id": "13.a",
+        "description": "Implement the commitment undertaken by developed-country parties to the United Nations Framework Convention on Climate Change to a goal of mobilizing jointly $100 billion annually by 2020 from all sources to address the needs of developing countries in the context of meaningful mitigation actions and transparency on implementation and fully operationalize the Green Climate Fund through its capitalization as soon as possible",
+        "sdg_code": "13",
+        "target_budget": 15045879.1324,
+        "target_expense": 6972669.3436,
+        "total_projects": 53,
+        "total_donors": 39
+      },
+      {
+        "target_id": "13.b",
+        "description": "Promote mechanisms for raising capacity for effective climate change-related planning and management in least developed countries and small island developing States, including focusing on women, youth and local and marginalized communities",
+        "sdg_code": "13",
+        "target_budget": 49151303.5468,
+        "target_expense": 28896509.6265,
+        "total_projects": 160,
+        "total_donors": 65
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "13",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 1153163301.0,
+        "total_expense": 574508553.0
+      },
+      {
+        "sdg_code": "13",
+        "short_name": "GCF",
+        "org_name": "GREEN CLIMATE FUND",
+        "total_budget": 952497912.0,
+        "total_expense": 602042830.0
+      },
+      {
+        "sdg_code": "13",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 419753652.0,
+        "total_expense": 235011903.0
+      },
+      {
+        "sdg_code": "13",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 268780877.0,
+        "total_expense": 207603651.0
+      },
+      {
+        "sdg_code": "13",
+        "short_name": "JPN",
+        "org_name": "GOVERNMENT OF JAPAN",
+        "total_budget": 224828027.0,
+        "total_expense": 148316534.0
+      },
+      {
+        "sdg_code": "13",
+        "short_name": "SIDA",
+        "org_name": "SWEDISH INTERNATIONAL DEVELOPMENT COOPERATION (SIDA)",
+        "total_budget": 221141336.0,
+        "total_expense": 166279579.0
+      },
+      {
+        "sdg_code": "13",
+        "short_name": "GER",
+        "org_name": "GOVERNMENT OF GERMANY",
+        "total_budget": 219458689.0,
+        "total_expense": 126755449.0
+      },
+      {
+        "sdg_code": "13",
+        "short_name": "MPU",
+        "org_name": "MONTREAL PROTOCOL",
+        "total_budget": 197962412.0,
+        "total_expense": 128100744.0
+      },
+      {
+        "sdg_code": "13",
+        "short_name": "ITA",
+        "org_name": "GOVERNMENT OF ITALY",
+        "total_budget": 188290050.0,
+        "total_expense": 69027183.0
+      },
+      {
+        "sdg_code": "13",
+        "short_name": "AF",
+        "org_name": "Adaptation Fund  (AF)",
+        "total_budget": 151311945.0,
+        "total_expense": 60706381.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "13",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 967252501.0,
+        "total_expense": 525258717.0
+      },
+      {
+        "sdg_code": "13",
+        "name": "Colombia",
+        "iso3": "COL",
+        "total_budget": 206744053.0,
+        "total_expense": 158731693.0
+      },
+      {
+        "sdg_code": "13",
+        "name": "China",
+        "iso3": "CHN",
+        "total_budget": 183871718.0,
+        "total_expense": 106879292.0
+      },
+      {
+        "sdg_code": "13",
+        "name": "Mexico",
+        "iso3": "MEX",
+        "total_budget": 164545609.0,
+        "total_expense": 71876156.0
+      },
+      {
+        "sdg_code": "13",
+        "name": "Fiji",
+        "iso3": "FJI",
+        "total_budget": 156085394.0,
+        "total_expense": 97341665.0
+      },
+      {
+        "sdg_code": "13",
+        "name": "Bangkok Regional Hub",
+        "iso3": "BRC",
+        "total_budget": 143125971.0,
+        "total_expense": 78954974.0
+      },
+      {
+        "sdg_code": "13",
+        "name": "Crisis Bureau",
+        "iso3": "H71",
+        "total_budget": 138103300.0,
+        "total_expense": 77733724.0
+      },
+      {
+        "sdg_code": "13",
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "total_budget": 135422803.0,
+        "total_expense": 107183981.0
+      },
+      {
+        "sdg_code": "13",
+        "name": "Egypt",
+        "iso3": "EGY",
+        "total_budget": 133494930.0,
+        "total_expense": 110981460.0
+      },
+      {
+        "sdg_code": "13",
+        "name": "Panama",
+        "iso3": "PAN",
+        "total_budget": 131659858.0,
+        "total_expense": 74388955.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "14",
+    "sdg_name": "Life below water",
+    "color": "0072b4",
+    "total_projects": 247.0,
+    "total_donors": 65.0,
+    "total_budget": 87978506.16,
+    "total_expense": 39832079.13,
+    "percentage": 1.29,
+    "target_details": [
+      {
+        "target_id": "14.1",
+        "description": "By 2025, prevent and significantly reduce marine pollution of all kinds, in particular from land-based activities, including marine debris and nutrient pollution",
+        "sdg_code": "14",
+        "target_budget": 8867690.5514,
+        "target_expense": 3464049.1469,
+        "total_projects": 43,
+        "total_donors": 21
+      },
+      {
+        "target_id": "14.2",
+        "description": "By 2020, sustainably manage and protect marine and coastal ecosystems to avoid significant adverse impacts, including by strengthening their resilience, and take action for their restoration in order to achieve healthy and productive oceans",
+        "sdg_code": "14",
+        "target_budget": 46824497.7159,
+        "target_expense": 21452449.7851,
+        "total_projects": 142,
+        "total_donors": 40
+      },
+      {
+        "target_id": "14.3",
+        "description": "Minimize and address the impacts of ocean acidification, including through enhanced scientific cooperation at all levels",
+        "sdg_code": "14",
+        "target_budget": 1426408.8804,
+        "target_expense": 501726.2215,
+        "total_projects": 7,
+        "total_donors": 4
+      },
+      {
+        "target_id": "14.4",
+        "description": "By 2020, effectively regulate harvesting and end overfishing, illegal, unreported and unregulated fishing and destructive fishing practices and implement science-based management plans, in order to restore fish stocks in the shortest time feasible, at least to levels that can produce maximum sustainable yield as determined by their biological characteristics",
+        "sdg_code": "14",
+        "target_budget": 3015812.1088,
+        "target_expense": 1757361.2311,
+        "total_projects": 18,
+        "total_donors": 9
+      },
+      {
+        "target_id": "14.5",
+        "description": "By 2020, conserve at least 10 per cent of coastal and marine areas, consistent with national and international law and based on the best available scientific information",
+        "sdg_code": "14",
+        "target_budget": 10156663.6709,
+        "target_expense": 4502999.5301,
+        "total_projects": 30,
+        "total_donors": 13
+      },
+      {
+        "target_id": "14.6",
+        "description": "By 2020, prohibit certain forms of fisheries subsidies which contribute to overcapacity and overfishing, eliminate subsidies that contribute to illegal, unreported and unregulated fishing and refrain from introducing new such subsidies, recognizing that appropriate and effective special and differential treatment for developing and least developed countries should be an integral part of the World Trade Organization fisheries subsidies negotiation[c]",
+        "sdg_code": "14",
+        "target_budget": 135608.2489,
+        "target_expense": 98793.2818,
+        "total_projects": 2,
+        "total_donors": 2
+      },
+      {
+        "target_id": "14.7",
+        "description": "By 2030, increase the economic benefits to small island developing States and least developed countries from the sustainable use of marine resources, including through sustainable management of fisheries, aquaculture and tourism",
+        "sdg_code": "14",
+        "target_budget": 10524735.9782,
+        "target_expense": 4126699.411,
+        "total_projects": 30,
+        "total_donors": 14
+      },
+      {
+        "target_id": "14.a",
+        "description": "Increase scientific knowledge, develop research capacity and transfer marine technology, taking into account the Intergovernmental Oceanographic Commission Criteria and Guidelines on the Transfer of Marine Technology, in order to improve ocean health and to enhance the contribution of marine biodiversity to the development of developing countries, in particular small island developing States and least developed countries",
+        "sdg_code": "14",
+        "target_budget": 1761121.2707,
+        "target_expense": 1476437.581,
+        "total_projects": 11,
+        "total_donors": 9
+      },
+      {
+        "target_id": "14.b",
+        "description": "Provide access for small-scale artisanal fishers to marine resources and markets",
+        "sdg_code": "14",
+        "target_budget": 1191111.363,
+        "target_expense": 430337.0585,
+        "total_projects": 10,
+        "total_donors": 7
+      },
+      {
+        "target_id": "14.c",
+        "description": "Enhance the conservation and sustainable use of oceans and their resources by implementing international law as reflected in the United Nations Convention on the Law of the Sea, which provides the legal framework for the conservation and sustainable use of oceans and their resources, as recalled in paragraph 158 of “The future we want”",
+        "sdg_code": "14",
+        "target_budget": 4074856.3765,
+        "target_expense": 2021225.8851,
+        "total_projects": 16,
+        "total_donors": 10
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "14",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 323511340.0,
+        "total_expense": 160771278.0
+      },
+      {
+        "sdg_code": "14",
+        "short_name": "SEMARNAT",
+        "org_name": "MEX-SECRETARIA DE MEDIO AMBIEN",
+        "total_budget": 66273568.0,
+        "total_expense": 23974336.0
+      },
+      {
+        "sdg_code": "14",
+        "short_name": "ITA",
+        "org_name": "GOVERNMENT OF ITALY",
+        "total_budget": 60935520.0,
+        "total_expense": 44067568.0
+      },
+      {
+        "sdg_code": "14",
+        "short_name": "JPN",
+        "org_name": "GOVERNMENT OF JAPAN",
+        "total_budget": 51493218.0,
+        "total_expense": 30572710.0
+      },
+      {
+        "sdg_code": "14",
+        "short_name": "UNEP",
+        "org_name": "UNITED NATIONS ENVIRONMENT PROGRAMME",
+        "total_budget": 34001958.0,
+        "total_expense": 9848363.0
+      },
+      {
+        "sdg_code": "14",
+        "short_name": "IDA",
+        "org_name": "Intl Dev Association (IDA)",
+        "total_budget": 31908840.0,
+        "total_expense": 4509780.0
+      },
+      {
+        "sdg_code": "14",
+        "short_name": "CLN RVR",
+        "org_name": "CLEAN RIVERS LTD",
+        "total_budget": 30116640.0,
+        "total_expense": 16469456.0
+      },
+      {
+        "sdg_code": "14",
+        "short_name": "DFATD",
+        "org_name": "Dept of Forgn Afrs Trade & Dev",
+        "total_budget": 26789304.0,
+        "total_expense": 10200038.0
+      },
+      {
+        "sdg_code": "14",
+        "short_name": "GCF",
+        "org_name": "GREEN CLIMATE FUND",
+        "total_budget": 23213592.0,
+        "total_expense": 8277990.0
+      },
+      {
+        "sdg_code": "14",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 22584853.0,
+        "total_expense": 11766472.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "14",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 127206527.0,
+        "total_expense": 78786230.0
+      },
+      {
+        "sdg_code": "14",
+        "name": "Barbados",
+        "iso3": "BRB",
+        "total_budget": 69743492.0,
+        "total_expense": 31034901.0
+      },
+      {
+        "sdg_code": "14",
+        "name": "Mexico",
+        "iso3": "MEX",
+        "total_budget": 69112194.0,
+        "total_expense": 24199127.0
+      },
+      {
+        "sdg_code": "14",
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "total_budget": 60585302.0,
+        "total_expense": 45834604.0
+      },
+      {
+        "sdg_code": "14",
+        "name": "GEF/GCF/AF unit",
+        "iso3": "H21",
+        "total_budget": 56887254.0,
+        "total_expense": 25228858.0
+      },
+      {
+        "sdg_code": "14",
+        "name": "Bangkok Regional Hub",
+        "iso3": "BRC",
+        "total_budget": 54627256.0,
+        "total_expense": 25283586.0
+      },
+      {
+        "sdg_code": "14",
+        "name": "Yemen",
+        "iso3": "YEM",
+        "total_budget": 31908840.0,
+        "total_expense": 4509780.0
+      },
+      {
+        "sdg_code": "14",
+        "name": "Fiji",
+        "iso3": "FJI",
+        "total_budget": 22182541.0,
+        "total_expense": 16112173.0
+      },
+      {
+        "sdg_code": "14",
+        "name": "Mauritius",
+        "iso3": "MUS",
+        "total_budget": 21362143.0,
+        "total_expense": 9202903.0
+      },
+      {
+        "sdg_code": "14",
+        "name": "Viet Nam",
+        "iso3": "VNM",
+        "total_budget": 21231762.0,
+        "total_expense": 7727860.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "15",
+    "sdg_name": "Life on Land",
+    "color": "37a740",
+    "total_projects": 783.0,
+    "total_donors": 159.0,
+    "total_budget": 394668402.92,
+    "total_expense": 178763497.38,
+    "percentage": 5.77,
+    "target_details": [
+      {
+        "target_id": "15.1",
+        "description": "By 2020, ensure the conservation, restoration and sustainable use of terrestrial and inland freshwater ecosystems and their services, in particular forests, wetlands, mountains and drylands, in line with obligations under international agreements",
+        "sdg_code": "15",
+        "target_budget": 87812375.2573,
+        "target_expense": 44183289.2072,
+        "total_projects": 325,
+        "total_donors": 91
+      },
+      {
+        "target_id": "15.2",
+        "description": "By 2020, promote the implementation of sustainable management of all types of forests, halt deforestation, restore degraded forests and substantially increase afforestation and reforestation globally",
+        "sdg_code": "15",
+        "target_budget": 97129449.5881,
+        "target_expense": 50932003.4199,
+        "total_projects": 238,
+        "total_donors": 78
+      },
+      {
+        "target_id": "15.3",
+        "description": "By 2030, combat desertification, restore degraded land and soil, including land affected by desertification, drought and floods, and strive to achieve a land degradation-neutral world",
+        "sdg_code": "15",
+        "target_budget": 24012205.8008,
+        "target_expense": 11583809.4104,
+        "total_projects": 91,
+        "total_donors": 33
+      },
+      {
+        "target_id": "15.4",
+        "description": "By 2030, ensure the conservation of mountain ecosystems, including their biodiversity, in order to enhance their capacity to provide benefits that are essential for sustainable development",
+        "sdg_code": "15",
+        "target_budget": 23280582.2173,
+        "target_expense": 11390878.7545,
+        "total_projects": 104,
+        "total_donors": 36
+      },
+      {
+        "target_id": "15.5",
+        "description": "Take urgent and significant action to reduce the degradation of natural habitats, halt the loss of biodiversity and, by 2020, protect and prevent the extinction of threatened species",
+        "sdg_code": "15",
+        "target_budget": 31639953.3407,
+        "target_expense": 15151635.4824,
+        "total_projects": 136,
+        "total_donors": 31
+      },
+      {
+        "target_id": "15.6",
+        "description": "Promote fair and equitable sharing of the benefits arising from the utilization of genetic resources and promote appropriate access to such resources, as internationally agreed",
+        "sdg_code": "15",
+        "target_budget": 6360777.4688,
+        "target_expense": 3116305.0841,
+        "total_projects": 28,
+        "total_donors": 18
+      },
+      {
+        "target_id": "15.7",
+        "description": "Take urgent action to end poaching and trafficking of protected species of flora and fauna and address both demand and supply of illegal wildlife products",
+        "sdg_code": "15",
+        "target_budget": 2217837.3683,
+        "target_expense": 1193081.7959,
+        "total_projects": 16,
+        "total_donors": 6
+      },
+      {
+        "target_id": "15.8",
+        "description": "By 2020, introduce measures to prevent the introduction and significantly reduce the impact of invasive alien species on land and water ecosystems and control or eradicate the priority species",
+        "sdg_code": "15",
+        "target_budget": 1182446.6962,
+        "target_expense": 423056.3356,
+        "total_projects": 4,
+        "total_donors": 4
+      },
+      {
+        "target_id": "15.9",
+        "description": "By 2020, integrate ecosystem and biodiversity values into national and local planning, development processes, poverty reduction strategies and accounts",
+        "sdg_code": "15",
+        "target_budget": 46944334.792,
+        "target_expense": 18664582.916,
+        "total_projects": 98,
+        "total_donors": 39
+      },
+      {
+        "target_id": "15.a",
+        "description": "Mobilize and significantly increase financial resources from all sources to conserve and sustainably use biodiversity and ecosystems",
+        "sdg_code": "15",
+        "target_budget": 63185636.1924,
+        "target_expense": 17772133.5953,
+        "total_projects": 107,
+        "total_donors": 34
+      },
+      {
+        "target_id": "15.b",
+        "description": "Mobilize significant resources from all sources and at all levels to finance sustainable forest management and provide adequate incentives to developing countries to advance such management, including for conservation and reforestation",
+        "sdg_code": "15",
+        "target_budget": 7241065.7174,
+        "target_expense": 2496765.65,
+        "total_projects": 28,
+        "total_donors": 21
+      },
+      {
+        "target_id": "15.c",
+        "description": "Enhance global support for efforts to combat poaching and trafficking of protected species, including by increasing the capacity of local communities to pursue sustainable livelihood opportunities",
+        "sdg_code": "15",
+        "target_budget": 3661738.4811,
+        "target_expense": 1855955.7257,
+        "total_projects": 15,
+        "total_donors": 5
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "15",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 1538945863.0,
+        "total_expense": 834946643.0
+      },
+      {
+        "sdg_code": "15",
+        "short_name": "GCF",
+        "org_name": "GREEN CLIMATE FUND",
+        "total_budget": 636510102.0,
+        "total_expense": 432241033.0
+      },
+      {
+        "sdg_code": "15",
+        "short_name": "GER",
+        "org_name": "GOVERNMENT OF GERMANY",
+        "total_budget": 205291543.0,
+        "total_expense": 100772417.0
+      },
+      {
+        "sdg_code": "15",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 184330766.0,
+        "total_expense": 117386103.0
+      },
+      {
+        "sdg_code": "15",
+        "short_name": "GOB",
+        "org_name": "ARG-GOBIERNO",
+        "total_budget": 159814946.0,
+        "total_expense": 38785540.0
+      },
+      {
+        "sdg_code": "15",
+        "short_name": "SEMARNAT",
+        "org_name": "MEX-SECRETARIA DE MEDIO AMBIEN",
+        "total_budget": 133437228.0,
+        "total_expense": 48625138.0
+      },
+      {
+        "sdg_code": "15",
+        "short_name": "DFATD",
+        "org_name": "Dept of Forgn Afrs Trade & Dev",
+        "total_budget": 103290148.0,
+        "total_expense": 49021095.0
+      },
+      {
+        "sdg_code": "15",
+        "short_name": "ITA",
+        "org_name": "GOVERNMENT OF ITALY",
+        "total_budget": 94013574.0,
+        "total_expense": 19376503.0
+      },
+      {
+        "sdg_code": "15",
+        "short_name": "AF",
+        "org_name": "Adaptation Fund  (AF)",
+        "total_budget": 83743799.0,
+        "total_expense": 42608173.0
+      },
+      {
+        "sdg_code": "15",
+        "short_name": "MPTF(JPAA)",
+        "org_name": "MPTFO AS AA FOR JP PASS THROUGH",
+        "total_budget": 81248728.0,
+        "total_expense": 50550786.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "15",
+        "name": "Brazil",
+        "iso3": "BRA",
+        "total_budget": 524072397.0,
+        "total_expense": 320416906.0
+      },
+      {
+        "sdg_code": "15",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 501475301.0,
+        "total_expense": 226080858.0
+      },
+      {
+        "sdg_code": "15",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 246107893.0,
+        "total_expense": 54737064.0
+      },
+      {
+        "sdg_code": "15",
+        "name": "Colombia",
+        "iso3": "COL",
+        "total_budget": 216188552.0,
+        "total_expense": 166816800.0
+      },
+      {
+        "sdg_code": "15",
+        "name": "Mexico",
+        "iso3": "MEX",
+        "total_budget": 165171785.0,
+        "total_expense": 69535645.0
+      },
+      {
+        "sdg_code": "15",
+        "name": "GEF/GCF/AF unit",
+        "iso3": "H21",
+        "total_budget": 105782870.0,
+        "total_expense": 57116932.0
+      },
+      {
+        "sdg_code": "15",
+        "name": "Philippines",
+        "iso3": "PHL",
+        "total_budget": 85838265.0,
+        "total_expense": 54059883.0
+      },
+      {
+        "sdg_code": "15",
+        "name": "Suriname",
+        "iso3": "SUR",
+        "total_budget": 85218758.0,
+        "total_expense": 51083078.0
+      },
+      {
+        "sdg_code": "15",
+        "name": "Democratic Republic of Congo",
+        "iso3": "COD",
+        "total_budget": 80574847.0,
+        "total_expense": 69373979.0
+      },
+      {
+        "sdg_code": "15",
+        "name": "Ethiopia",
+        "iso3": "ETH",
+        "total_budget": 76842549.0,
+        "total_expense": 50828436.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "16",
+    "sdg_name": "Peace, justice, and strong institutions",
+    "color": "004b80",
+    "total_projects": 1747.0,
+    "total_donors": 524.0,
+    "total_budget": 1415815300.78,
+    "total_expense": 852773407.33,
+    "percentage": 20.7,
+    "target_details": [
+      {
+        "target_id": "16.1",
+        "description": "Significantly reduce all forms of violence and related death rates everywhere",
+        "sdg_code": "16",
+        "target_budget": 99427071.4974,
+        "target_expense": 65508823.9459,
+        "total_projects": 203,
+        "total_donors": 111
+      },
+      {
+        "target_id": "16.10",
+        "description": "Ensure public access to information and protect fundamental freedoms, in accordance with national legislation and international agreements",
+        "sdg_code": "16",
+        "target_budget": 21889318.0196,
+        "target_expense": 13980694.8943,
+        "total_projects": 119,
+        "total_donors": 75
+      },
+      {
+        "target_id": "16.2",
+        "description": "End abuse, exploitation, trafficking and all forms of violence against and torture of children",
+        "sdg_code": "16",
+        "target_budget": 6216109.8638,
+        "target_expense": 3815562.757,
+        "total_projects": 21,
+        "total_donors": 31
+      },
+      {
+        "target_id": "16.3",
+        "description": "Promote the rule of law at the national and international levels and ensure equal access to justice for all",
+        "sdg_code": "16",
+        "target_budget": 282564428.4049,
+        "target_expense": 175565617.4928,
+        "total_projects": 421,
+        "total_donors": 175
+      },
+      {
+        "target_id": "16.4",
+        "description": "By 2030, significantly reduce illicit financial and arms flows, strengthen the recovery and return of stolen assets and combat all forms of organized crime",
+        "sdg_code": "16",
+        "target_budget": 20060686.4196,
+        "target_expense": 11916658.1994,
+        "total_projects": 55,
+        "total_donors": 39
+      },
+      {
+        "target_id": "16.5",
+        "description": "Substantially reduce corruption and bribery in all their forms",
+        "sdg_code": "16",
+        "target_budget": 41773007.1055,
+        "target_expense": 35794097.0266,
+        "total_projects": 100,
+        "total_donors": 56
+      },
+      {
+        "target_id": "16.6",
+        "description": "Develop effective, accountable and transparent institutions at all levels",
+        "sdg_code": "16",
+        "target_budget": 602194971.7976,
+        "target_expense": 331750369.2978,
+        "total_projects": 901,
+        "total_donors": 389
+      },
+      {
+        "target_id": "16.7",
+        "description": "Ensure responsive, inclusive, participatory and representative decision-making at all levels",
+        "sdg_code": "16",
+        "target_budget": 149189895.9186,
+        "target_expense": 89128228.2958,
+        "total_projects": 598,
+        "total_donors": 245
+      },
+      {
+        "target_id": "16.8",
+        "description": "Broaden and strengthen the participation of developing countries in the institutions of global governance",
+        "sdg_code": "16",
+        "target_budget": 30078128.6329,
+        "target_expense": 22574539.0461,
+        "total_projects": 59,
+        "total_donors": 58
+      },
+      {
+        "target_id": "16.9",
+        "description": "By 2030, provide legal identity for all, including birth registration",
+        "sdg_code": "16",
+        "target_budget": 21256440.0791,
+        "target_expense": 14850615.8588,
+        "total_projects": 30,
+        "total_donors": 40
+      },
+      {
+        "target_id": "16.a",
+        "description": "Strengthen relevant national institutions, including through international cooperation, for building capacity at all levels, in particular in developing countries, to prevent violence and combat terrorism and crime",
+        "sdg_code": "16",
+        "target_budget": 124288367.7496,
+        "target_expense": 78847737.9769,
+        "total_projects": 264,
+        "total_donors": 118
+      },
+      {
+        "target_id": "16.b",
+        "description": "Promote and enforce non-discriminatory laws and policies for sustainable development",
+        "sdg_code": "16",
+        "target_budget": 16876875.2895,
+        "target_expense": 9040462.5352,
+        "total_projects": 68,
+        "total_donors": 70
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "16",
+        "short_name": "GOB",
+        "org_name": "ARG-GOBIERNO",
+        "total_budget": 2976643312.0,
+        "total_expense": 1672387208.0
+      },
+      {
+        "sdg_code": "16",
+        "short_name": "GUA",
+        "org_name": "GOVERNMENT OF GUATEMALA",
+        "total_budget": 1080753266.0,
+        "total_expense": 733748564.0
+      },
+      {
+        "sdg_code": "16",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 1009547238.0,
+        "total_expense": 602108098.0
+      },
+      {
+        "sdg_code": "16",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 901654677.0,
+        "total_expense": 519664116.0
+      },
+      {
+        "sdg_code": "16",
+        "short_name": "NET",
+        "org_name": "GOVERNMENT OF NETHERLANDS",
+        "total_budget": 457190457.0,
+        "total_expense": 336418070.0
+      },
+      {
+        "sdg_code": "16",
+        "short_name": "KOICA",
+        "org_name": "KOREA INTERN. COOPERATION AGENCY",
+        "total_budget": 380287770.0,
+        "total_expense": 238264494.0
+      },
+      {
+        "sdg_code": "16",
+        "short_name": "GOBIERNO",
+        "org_name": "PAR-GOBIERNO DEL PARAGUAY",
+        "total_budget": 376361922.0,
+        "total_expense": 337309154.0
+      },
+      {
+        "sdg_code": "16",
+        "short_name": "MIC",
+        "org_name": "EGY-MINISTRY OF INTERNATIONAL",
+        "total_budget": 366888042.0,
+        "total_expense": 35116110.0
+      },
+      {
+        "sdg_code": "16",
+        "short_name": "JPN",
+        "org_name": "GOVERNMENT OF JAPAN",
+        "total_budget": 353340513.0,
+        "total_expense": 297136241.0
+      },
+      {
+        "sdg_code": "16",
+        "short_name": "GVT",
+        "org_name": "HAI-GOVERNMENT OF HAITI",
+        "total_budget": 321986878.0,
+        "total_expense": 267019845.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "16",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 2978017061.0,
+        "total_expense": 1672963351.0
+      },
+      {
+        "sdg_code": "16",
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "total_budget": 1113092665.0,
+        "total_expense": 755254775.0
+      },
+      {
+        "sdg_code": "16",
+        "name": "Ethiopia",
+        "iso3": "ETH",
+        "total_budget": 668633912.0,
+        "total_expense": 529951235.0
+      },
+      {
+        "sdg_code": "16",
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "total_budget": 562924180.0,
+        "total_expense": 315029189.0
+      },
+      {
+        "sdg_code": "16",
+        "name": "Colombia",
+        "iso3": "COL",
+        "total_budget": 522704776.0,
+        "total_expense": 462046345.0
+      },
+      {
+        "sdg_code": "16",
+        "name": "Brazil",
+        "iso3": "BRA",
+        "total_budget": 484677298.0,
+        "total_expense": 265130011.0
+      },
+      {
+        "sdg_code": "16",
+        "name": "Haiti",
+        "iso3": "HTI",
+        "total_budget": 445855386.0,
+        "total_expense": 348792877.0
+      },
+      {
+        "sdg_code": "16",
+        "name": "Regional Center - Addis Ababa",
+        "iso3": "R12",
+        "total_budget": 421661415.0,
+        "total_expense": 234766184.0
+      },
+      {
+        "sdg_code": "16",
+        "name": "Egypt",
+        "iso3": "EGY",
+        "total_budget": 405576872.0,
+        "total_expense": 58168077.0
+      },
+      {
+        "sdg_code": "16",
+        "name": "Paraguay",
+        "iso3": "PRY",
+        "total_budget": 378008071.0,
+        "total_expense": 337422909.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "17",
+    "sdg_name": "Partnerships for the goals",
+    "color": "17305d",
+    "total_projects": 758.0,
+    "total_donors": 391.0,
+    "total_budget": 321030148.06,
+    "total_expense": 192838114.57,
+    "percentage": 4.69,
+    "target_details": [
+      {
+        "target_id": "17.1",
+        "description": "Strengthen domestic resource mobilization, including through international support to developing countries, to improve domestic capacity for tax and other revenue collection",
+        "sdg_code": "17",
+        "target_budget": 18969284.9343,
+        "target_expense": 11009816.1472,
+        "total_projects": 101,
+        "total_donors": 66
+      },
+      {
+        "target_id": "17.10",
+        "description": "Promote a universal, rules-based, open, non‑discriminatory and equitable multilateral trading system under the World Trade Organization, including through the conclusion of negotiations under its Doha Development Agenda",
+        "sdg_code": "17",
+        "target_budget": 414350.4,
+        "target_expense": 196279.325,
+        "total_projects": 3,
+        "total_donors": 4
+      },
+      {
+        "target_id": "17.11",
+        "description": "Significantly increase the exports of developing countries, in particular with a view to doubling the least developed countries’ share of global exports by 2020",
+        "sdg_code": "17",
+        "target_budget": 1947305.6247,
+        "target_expense": 1172508.5876,
+        "total_projects": 8,
+        "total_donors": 4
+      },
+      {
+        "target_id": "17.12",
+        "description": "Realize timely implementation of duty-free and quota-free market access on a lasting basis for all least developed countries, consistent with World Trade Organization decisions, including by ensuring that preferential rules of origin applicable to imports from least developed countries are transparent and simple, and contribute to facilitating market access",
+        "sdg_code": "17",
+        "target_budget": 100918.3244,
+        "target_expense": 72198.6272,
+        "total_projects": 2,
+        "total_donors": 3
+      },
+      {
+        "target_id": "17.13",
+        "description": "Enhance global macroeconomic stability, including through policy coordination and policy coherence",
+        "sdg_code": "17",
+        "target_budget": 1039613.7192,
+        "target_expense": 615772.0234,
+        "total_projects": 13,
+        "total_donors": 12
+      },
+      {
+        "target_id": "17.14",
+        "description": "Enhance policy coherence for sustainable development",
+        "sdg_code": "17",
+        "target_budget": 11136036.3564,
+        "target_expense": 7328425.7485,
+        "total_projects": 101,
+        "total_donors": 112
+      },
+      {
+        "target_id": "17.15",
+        "description": "Respect each country’s policy space and leadership to establish and implement policies for poverty eradication and sustainable development",
+        "sdg_code": "17",
+        "target_budget": 120.0,
+        "target_expense": 13.0,
+        "total_projects": 1,
+        "total_donors": 1
+      },
+      {
+        "target_id": "17.16",
+        "description": "Enhance the Global Partnership for Sustainable Development, complemented by multi-stakeholder partnerships that mobilize and share knowledge, expertise, technology and financial resources, to support the achievement of the Sustainable Development Goals in all countries, in particular developing countries",
+        "sdg_code": "17",
+        "target_budget": 45350198.4052,
+        "target_expense": 28036730.3416,
+        "total_projects": 181,
+        "total_donors": 144
+      },
+      {
+        "target_id": "17.17",
+        "description": "Encourage and promote effective public, public-private and civil society partnerships, building on the experience and resourcing strategies of partnerships",
+        "sdg_code": "17",
+        "target_budget": 30483874.9602,
+        "target_expense": 18693777.4608,
+        "total_projects": 116,
+        "total_donors": 114
+      },
+      {
+        "target_id": "17.18",
+        "description": "By 2020, enhance capacity-building support to developing countries, including for least developed countries and small island developing States, to increase significantly the availability of high-quality, timely and reliable data disaggregated by income, gender, age, race, ethnicity, migratory status, disability, geographic location and other characteristics relevant in national contexts",
+        "sdg_code": "17",
+        "target_budget": 44195385.0926,
+        "target_expense": 35522813.9587,
+        "total_projects": 124,
+        "total_donors": 125
+      },
+      {
+        "target_id": "17.19",
+        "description": "By 2030, build on existing initiatives to develop measurements of progress on sustainable development that complement gross domestic product, and support statistical capacity-building in developing countries",
+        "sdg_code": "17",
+        "target_budget": 9089622.0665,
+        "target_expense": 4618986.3534,
+        "total_projects": 33,
+        "total_donors": 44
+      },
+      {
+        "target_id": "17.2",
+        "description": "Developed countries to implement fully their official development assistance commitments, including the commitment by many developed countries to achieve the target of 0.7 per cent of gross national income for official development assistance (ODA/GNI) to developing countries and 0.15 to 0.20 per cent of ODA/GNI to least developed countries; ODA providers are encouraged to consider setting a target to provide at least 0.20 per cent of ODA/GNI to least developed countries",
+        "sdg_code": "17",
+        "target_budget": 2201771.5367,
+        "target_expense": 559172.9692,
+        "total_projects": 9,
+        "total_donors": 11
+      },
+      {
+        "target_id": "17.3",
+        "description": "Mobilize additional financial resources for developing countries from multiple sources",
+        "sdg_code": "17",
+        "target_budget": 53432032.5199,
+        "target_expense": 23786739.762,
+        "total_projects": 119,
+        "total_donors": 90
+      },
+      {
+        "target_id": "17.4",
+        "description": "Assist developing countries in attaining long-term debt sustainability through coordinated policies aimed at fostering debt financing, debt relief and debt restructuring, as appropriate, and address the external debt of highly indebted poor countries to reduce debt distress",
+        "sdg_code": "17",
+        "target_budget": 1986583.7992,
+        "target_expense": 1238114.1462,
+        "total_projects": 21,
+        "total_donors": 18
+      },
+      {
+        "target_id": "17.5",
+        "description": "Adopt and implement investment promotion regimes for least developed countries",
+        "sdg_code": "17",
+        "target_budget": 4404452.1973,
+        "target_expense": 1980904.0306,
+        "total_projects": 21,
+        "total_donors": 23
+      },
+      {
+        "target_id": "17.6",
+        "description": "Enhance North-South, South-South and triangular regional and international cooperation on and access to science, technology and innovation and enhance knowledge-sharing on mutually agreed terms, including through improved coordination among existing mechanisms, in particular at the United Nations level, and through a global technology facilitation mechanism",
+        "sdg_code": "17",
+        "target_budget": 19081324.1984,
+        "target_expense": 11099038.0808,
+        "total_projects": 74,
+        "total_donors": 63
+      },
+      {
+        "target_id": "17.7",
+        "description": "Promote the development, transfer, dissemination and diffusion of environmentally sound technologies to developing countries on favourable terms, including on concessional and preferential terms, as mutually agreed",
+        "sdg_code": "17",
+        "target_budget": 10891788.0272,
+        "target_expense": 5586071.9362,
+        "total_projects": 29,
+        "total_donors": 27
+      },
+      {
+        "target_id": "17.8",
+        "description": "Fully operationalize the technology bank and science, technology and innovation capacity-building mechanism for least developed countries by 2017 and enhance the use of enabling technology, in particular information and communications technology",
+        "sdg_code": "17",
+        "target_budget": 1304227.8417,
+        "target_expense": 811359.913,
+        "total_projects": 20,
+        "total_donors": 21
+      },
+      {
+        "target_id": "17.9",
+        "description": "Enhance international support for implementing effective and targeted capacity-building in developing countries to support national plans to implement all the Sustainable Development Goals, including through North-South, South-South and triangular cooperation",
+        "sdg_code": "17",
+        "target_budget": 65001258.0591,
+        "target_expense": 40509392.161,
+        "total_projects": 161,
+        "total_donors": 162
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "17",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 807592707.0,
+        "total_expense": 560644159.0
+      },
+      {
+        "sdg_code": "17",
+        "short_name": "EGY-MSMEDA",
+        "org_name": "Micro Sml & Med Ent Dev Agency",
+        "total_budget": 237032166.0,
+        "total_expense": 170721198.0
+      },
+      {
+        "sdg_code": "17",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 197251963.0,
+        "total_expense": 127655084.0
+      },
+      {
+        "sdg_code": "17",
+        "short_name": "GOVTDMI",
+        "org_name": "BAR-GOVERNMENT OF DOMINICA",
+        "total_budget": 182419839.0,
+        "total_expense": 177534448.0
+      },
+      {
+        "sdg_code": "17",
+        "short_name": "MCIT",
+        "org_name": "EGY-MINISTRY OF COMMUNICATION",
+        "total_budget": 180490536.0,
+        "total_expense": 111712170.0
+      },
+      {
+        "sdg_code": "17",
+        "short_name": "ITA",
+        "org_name": "GOVERNMENT OF ITALY",
+        "total_budget": 156945815.0,
+        "total_expense": 66383040.0
+      },
+      {
+        "sdg_code": "17",
+        "short_name": "UNDP-FW",
+        "org_name": "UNDP Funding Windows",
+        "total_budget": 147707867.0,
+        "total_expense": 45270550.0
+      },
+      {
+        "sdg_code": "17",
+        "short_name": "GFATM",
+        "org_name": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+        "total_budget": 142475199.0,
+        "total_expense": 134814789.0
+      },
+      {
+        "sdg_code": "17",
+        "short_name": "BRA-IBA",
+        "org_name": "BRA-Instituto Bras. Do Algodao",
+        "total_budget": 139953204.0,
+        "total_expense": 88229472.0
+      },
+      {
+        "sdg_code": "17",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 138328992.0,
+        "total_expense": 57959400.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "17",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 691696003.0,
+        "total_expense": 345220344.0
+      },
+      {
+        "sdg_code": "17",
+        "name": "Egypt",
+        "iso3": "EGY",
+        "total_budget": 504430122.0,
+        "total_expense": 339825791.0
+      },
+      {
+        "sdg_code": "17",
+        "name": "Brazil",
+        "iso3": "BRA",
+        "total_budget": 341161998.0,
+        "total_expense": 195359272.0
+      },
+      {
+        "sdg_code": "17",
+        "name": "Cuba",
+        "iso3": "CUB",
+        "total_budget": 195222465.0,
+        "total_expense": 30040786.0
+      },
+      {
+        "sdg_code": "17",
+        "name": "Dominica",
+        "iso3": "DMA",
+        "total_budget": 182419839.0,
+        "total_expense": 177534448.0
+      },
+      {
+        "sdg_code": "17",
+        "name": "Gabon",
+        "iso3": "GAB",
+        "total_budget": 142270549.0,
+        "total_expense": 27586407.0
+      },
+      {
+        "sdg_code": "17",
+        "name": "Zimbabwe",
+        "iso3": "ZWE",
+        "total_budget": 127360545.0,
+        "total_expense": 109035881.0
+      },
+      {
+        "sdg_code": "17",
+        "name": "GEF/GCF/AF unit",
+        "iso3": "H21",
+        "total_budget": 99269084.0,
+        "total_expense": 50377543.0
+      },
+      {
+        "sdg_code": "17",
+        "name": "Afghanistan",
+        "iso3": "AFG",
+        "total_budget": 97719544.0,
+        "total_expense": 66703920.0
+      },
+      {
+        "sdg_code": "17",
+        "name": "Uganda",
+        "iso3": "UGA",
+        "total_budget": 91046176.0,
+        "total_expense": 67121232.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "2",
+    "sdg_name": "Zero hunger",
+    "color": "cd9525",
+    "total_projects": 198.0,
+    "total_donors": 106.0,
+    "total_budget": 145803560.36,
+    "total_expense": 83645408.12,
+    "percentage": 2.13,
+    "target_details": [
+      {
+        "target_id": "2.1",
+        "description": "By 2030, end hunger and ensure access by all people, in particular the poor and people in vulnerable situations, including infants, to safe, nutritious and sufficient food all year round",
+        "sdg_code": "2",
+        "target_budget": 36402462.1352,
+        "target_expense": 22389646.6823,
+        "total_projects": 42,
+        "total_donors": 36
+      },
+      {
+        "target_id": "2.2",
+        "description": "By 2030, end all forms of malnutrition, including achieving, by 2025, the internationally agreed targets on stunting and wasting in children under 5 years of age, and address the nutritional needs of adolescent girls, pregnant and lactating women and older persons",
+        "sdg_code": "2",
+        "target_budget": 30188336.1978,
+        "target_expense": 18910890.1182,
+        "total_projects": 4,
+        "total_donors": 9
+      },
+      {
+        "target_id": "2.3",
+        "description": "By 2030, double the agricultural productivity and incomes of small-scale food producers, in particular women, indigenous peoples, family farmers, pastoralists and fishers, including through secure and equal access to land, other productive resources and inputs, knowledge, financial services, markets and opportunities for value addition and non-farm employment",
+        "sdg_code": "2",
+        "target_budget": 26355295.7627,
+        "target_expense": 15736370.2512,
+        "total_projects": 76,
+        "total_donors": 60
+      },
+      {
+        "target_id": "2.4",
+        "description": "By 2030, ensure sustainable food production systems and implement resilient agricultural practices that increase productivity and production, that help maintain ecosystems, that strengthen capacity for adaptation to climate change, extreme weather, drought, flooding and other disasters and that progressively improve land and soil quality",
+        "sdg_code": "2",
+        "target_budget": 48544773.8956,
+        "target_expense": 24767745.7021,
+        "total_projects": 100,
+        "total_donors": 58
+      },
+      {
+        "target_id": "2.5",
+        "description": "By 2020, maintain the genetic diversity of seeds, cultivated plants and farmed and domesticated animals and their related wild species, including through soundly managed and diversified seed and plant banks at the national, regional and international levels, and promote access to and fair and equitable sharing of benefits arising from the utilization of genetic resources and associated traditional knowledge, as internationally agreed",
+        "sdg_code": "2",
+        "target_budget": 1192952.4829,
+        "target_expense": 751109.2936,
+        "total_projects": 7,
+        "total_donors": 10
+      },
+      {
+        "target_id": "2.a",
+        "description": "Increase investment, including through enhanced international cooperation, in rural infrastructure, agricultural research and extension services, technology development and plant and livestock gene banks in order to enhance agricultural productive capacity in developing countries, in particular least developed countries",
+        "sdg_code": "2",
+        "target_budget": 2417450.8183,
+        "target_expense": 716231.0749,
+        "total_projects": 8,
+        "total_donors": 5
+      },
+      {
+        "target_id": "2.b",
+        "description": "Correct and prevent trade restrictions and distortions in world agricultural markets, including through the parallel elimination of all forms of agricultural export subsidies and all export measures with equivalent effect, in accordance with the mandate of the Doha Development Round",
+        "sdg_code": "2",
+        "target_budget": 27162.25,
+        "target_expense": 26415.625,
+        "total_projects": 1,
+        "total_donors": 1
+      },
+      {
+        "target_id": "2.c",
+        "description": "Adopt measures to ensure the proper functioning of food commodity markets and their derivatives and facilitate timely access to market information, including on food reserves, in order to help limit extreme food price volatility",
+        "sdg_code": "2",
+        "target_budget": 675126.8196,
+        "target_expense": 346999.3686,
+        "total_projects": 6,
+        "total_donors": 4
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "2",
+        "short_name": "GOB",
+        "org_name": "ARG-GOBIERNO",
+        "total_budget": 1085354556.0,
+        "total_expense": 679983204.0
+      },
+      {
+        "sdg_code": "2",
+        "short_name": "TUR",
+        "org_name": "GOVERNMENT OF TURKIYE",
+        "total_budget": 162663760.0,
+        "total_expense": 91373488.0
+      },
+      {
+        "sdg_code": "2",
+        "short_name": "KFW",
+        "org_name": "KREDITANSTALT FUR WIEDERAUFBAU",
+        "total_budget": 161702194.0,
+        "total_expense": 86841604.0
+      },
+      {
+        "sdg_code": "2",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 108788353.0,
+        "total_expense": 38476704.0
+      },
+      {
+        "sdg_code": "2",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 70745761.0,
+        "total_expense": 36780756.0
+      },
+      {
+        "sdg_code": "2",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 65302690.0,
+        "total_expense": 48861556.0
+      },
+      {
+        "sdg_code": "2",
+        "short_name": "AF",
+        "org_name": "Adaptation Fund  (AF)",
+        "total_budget": 46004978.0,
+        "total_expense": 17688498.0
+      },
+      {
+        "sdg_code": "2",
+        "short_name": "GCF",
+        "org_name": "GREEN CLIMATE FUND",
+        "total_budget": 45644277.0,
+        "total_expense": 17763011.0
+      },
+      {
+        "sdg_code": "2",
+        "short_name": "MFA NORWAY",
+        "org_name": "NOR - MINISTRY OF FOREIGN AFFAIRS",
+        "total_budget": 45211036.0,
+        "total_expense": 23968780.0
+      },
+      {
+        "sdg_code": "2",
+        "short_name": "ISDB",
+        "org_name": "ISLAMIC DEVELOPMENT BANK",
+        "total_budget": 39004989.0,
+        "total_expense": 11663568.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "2",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 1085354556.0,
+        "total_expense": 679983204.0
+      },
+      {
+        "sdg_code": "2",
+        "name": "Turkiye",
+        "iso3": "TUR",
+        "total_budget": 165113760.0,
+        "total_expense": 92756562.0
+      },
+      {
+        "sdg_code": "2",
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "total_budget": 161896230.0,
+        "total_expense": 87036460.0
+      },
+      {
+        "sdg_code": "2",
+        "name": "Sudan, Republic of the",
+        "iso3": "SDN",
+        "total_budget": 101286018.0,
+        "total_expense": 65036274.0
+      },
+      {
+        "sdg_code": "2",
+        "name": "Cuba",
+        "iso3": "CUB",
+        "total_budget": 86560776.0,
+        "total_expense": 18952368.0
+      },
+      {
+        "sdg_code": "2",
+        "name": "Democratic Republic of Congo",
+        "iso3": "COD",
+        "total_budget": 61256773.0,
+        "total_expense": 31823321.0
+      },
+      {
+        "sdg_code": "2",
+        "name": "Nepal",
+        "iso3": "NPL",
+        "total_budget": 54998376.0,
+        "total_expense": 30568672.0
+      },
+      {
+        "sdg_code": "2",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 51800981.0,
+        "total_expense": 28428557.0
+      },
+      {
+        "sdg_code": "2",
+        "name": "Zambia",
+        "iso3": "ZMB",
+        "total_budget": 50569191.0,
+        "total_expense": 21505091.0
+      },
+      {
+        "sdg_code": "2",
+        "name": "Dakar Regional Service Centre",
+        "iso3": "R11",
+        "total_budget": 39873425.0,
+        "total_expense": 12653300.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "3",
+    "sdg_name": "Good health and well-being",
+    "color": "23903f",
+    "total_projects": 310.0,
+    "total_donors": 183.0,
+    "total_budget": 841418121.58,
+    "total_expense": 567696295.98,
+    "percentage": 12.3,
+    "target_details": [
+      {
+        "target_id": "3.1",
+        "description": "By 2030, reduce the global maternal mortality ratio to less than 70 per 100,000 live births",
+        "sdg_code": "3",
+        "target_budget": 6294662.3474,
+        "target_expense": 6402591.5956,
+        "total_projects": 2,
+        "total_donors": 4
+      },
+      {
+        "target_id": "3.2",
+        "description": "By 2030, end preventable deaths of newborns and children under 5 years of age, with all countries aiming to reduce neonatal mortality to at least as low as 12 per 1,000 live births and under-5 mortality to at least as low as 25 per 1,000 live births",
+        "sdg_code": "3",
+        "target_budget": 76140637.2936,
+        "target_expense": 51576910.4591,
+        "total_projects": 16,
+        "total_donors": 49
+      },
+      {
+        "target_id": "3.3",
+        "description": "By 2030, end the epidemics of AIDS, tuberculosis, malaria and neglected tropical diseases and combat hepatitis, water-borne diseases and other communicable diseases",
+        "sdg_code": "3",
+        "target_budget": 488672579.7911,
+        "target_expense": 380021284.5958,
+        "total_projects": 135,
+        "total_donors": 98
+      },
+      {
+        "target_id": "3.4",
+        "description": "By 2030, reduce by one third premature mortality from non-communicable diseases through prevention and treatment and promote mental health and well-being",
+        "sdg_code": "3",
+        "target_budget": 5892506.9855,
+        "target_expense": 5622835.2747,
+        "total_projects": 19,
+        "total_donors": 19
+      },
+      {
+        "target_id": "3.5",
+        "description": "Strengthen the prevention and treatment of substance abuse, including narcotic drug abuse and harmful use of alcohol",
+        "sdg_code": "3",
+        "target_budget": 503726.3094,
+        "target_expense": 1165067.5396,
+        "total_projects": 8,
+        "total_donors": 6
+      },
+      {
+        "target_id": "3.6",
+        "description": "By 2020, halve the number of global deaths and injuries from road traffic accidents",
+        "sdg_code": "3",
+        "target_budget": 59708.1799,
+        "target_expense": 54979.4183,
+        "total_projects": 3,
+        "total_donors": 3
+      },
+      {
+        "target_id": "3.7",
+        "description": "By 2030, ensure universal access to sexual and reproductive health-care services, including for family planning, information and education, and the integration of reproductive health into national strategies and programmes",
+        "sdg_code": "3",
+        "target_budget": 10173465.1263,
+        "target_expense": 5882003.7148,
+        "total_projects": 14,
+        "total_donors": 9
+      },
+      {
+        "target_id": "3.8",
+        "description": "Achieve universal health coverage, including financial risk protection, access to quality essential health-care services and access to safe, effective, quality and affordable essential medicines and vaccines for all",
+        "sdg_code": "3",
+        "target_budget": 190989257.47,
+        "target_expense": 85708408.531,
+        "total_projects": 91,
+        "total_donors": 73
+      },
+      {
+        "target_id": "3.9",
+        "description": "By 2030, substantially reduce the number of deaths and illnesses from hazardous chemicals and air, water and soil pollution and contamination",
+        "sdg_code": "3",
+        "target_budget": 11482165.5455,
+        "target_expense": 6214036.5589,
+        "total_projects": 45,
+        "total_donors": 32
+      },
+      {
+        "target_id": "3.a",
+        "description": "Strengthen the implementation of the World Health Organization Framework Convention on Tobacco Control in all countries, as appropriate",
+        "sdg_code": "3",
+        "target_budget": 257946.5594,
+        "target_expense": 30008.3322,
+        "total_projects": 2,
+        "total_donors": 2
+      },
+      {
+        "target_id": "3.b",
+        "description": "Support the research and development of vaccines and medicines for the communicable and non‑communicable diseases that primarily affect developing countries, provide access to affordable essential medicines and vaccines, in accordance with the Doha Declaration on the TRIPS Agreement and Public Health, which affirms the right of developing countries to use to the full the provisions in the Agreement on Trade-Related Aspects of Intellectual Property Rights regarding flexibilities to protect public health, and, in particular, provide access to medicines for all",
+        "sdg_code": "3",
+        "target_budget": 12990971.3615,
+        "target_expense": 9444042.6324,
+        "total_projects": 6,
+        "total_donors": 10
+      },
+      {
+        "target_id": "3.c",
+        "description": "Substantially increase health financing and the recruitment, development, training and retention of the health workforce in developing countries, especially in least developed countries and small island developing States",
+        "sdg_code": "3",
+        "target_budget": 6793783.9353,
+        "target_expense": 5297873.4695,
+        "total_projects": 6,
+        "total_donors": 15
+      },
+      {
+        "target_id": "3.d",
+        "description": "Strengthen the capacity of all countries, in particular developing countries, for early warning, risk reduction and management of national and global health risks",
+        "sdg_code": "3",
+        "target_budget": 31166710.6773,
+        "target_expense": 10276253.8621,
+        "total_projects": 33,
+        "total_donors": 27
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "3",
+        "short_name": "GFATM",
+        "org_name": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+        "total_budget": 1729796318.0,
+        "total_expense": 1689138701.0
+      },
+      {
+        "sdg_code": "3",
+        "short_name": "GOB",
+        "org_name": "ARG-GOBIERNO",
+        "total_budget": 1618091166.0,
+        "total_expense": 258359565.0
+      },
+      {
+        "sdg_code": "3",
+        "short_name": "JPN",
+        "org_name": "GOVERNMENT OF JAPAN",
+        "total_budget": 1321325076.0,
+        "total_expense": 1085386558.0
+      },
+      {
+        "sdg_code": "3",
+        "short_name": "TUK",
+        "org_name": "GOVERNMENT OF TURKMENISTAN",
+        "total_budget": 216661111.0,
+        "total_expense": 243363854.0
+      },
+      {
+        "sdg_code": "3",
+        "short_name": "GAVI",
+        "org_name": "GAVI",
+        "total_budget": 188331189.0,
+        "total_expense": 112638978.0
+      },
+      {
+        "sdg_code": "3",
+        "short_name": "ANG",
+        "org_name": "GOVERNMENT OF ANGOLA",
+        "total_budget": 160678445.0,
+        "total_expense": 42428983.0
+      },
+      {
+        "sdg_code": "3",
+        "short_name": "CABEI",
+        "org_name": "CENTRAL AMER BANK FOR EOCNOMIC INTEGRATION",
+        "total_budget": 128646140.0,
+        "total_expense": 0.0
+      },
+      {
+        "sdg_code": "3",
+        "short_name": "SUD",
+        "org_name": "GOVERNMENT OF SUDAN",
+        "total_budget": 108407038.0,
+        "total_expense": 93260442.0
+      },
+      {
+        "sdg_code": "3",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 106990203.0,
+        "total_expense": 35532559.0
+      },
+      {
+        "sdg_code": "3",
+        "short_name": "INS",
+        "org_name": "GOVERNMENT OF INDONESIA",
+        "total_budget": 103504310.0,
+        "total_expense": 113843840.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "3",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 1619862330.0,
+        "total_expense": 258359565.0
+      },
+      {
+        "sdg_code": "3",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 1414747784.0,
+        "total_expense": 1149851638.0
+      },
+      {
+        "sdg_code": "3",
+        "name": "Zimbabwe",
+        "iso3": "ZWE",
+        "total_budget": 661378368.0,
+        "total_expense": 453146962.0
+      },
+      {
+        "sdg_code": "3",
+        "name": "India",
+        "iso3": "IND",
+        "total_budget": 446432811.0,
+        "total_expense": 289542414.0
+      },
+      {
+        "sdg_code": "3",
+        "name": "Angola",
+        "iso3": "AGO",
+        "total_budget": 268015378.0,
+        "total_expense": 156241684.0
+      },
+      {
+        "sdg_code": "3",
+        "name": "Democratic Republic of Congo",
+        "iso3": "COD",
+        "total_budget": 251888795.0,
+        "total_expense": 366529503.0
+      },
+      {
+        "sdg_code": "3",
+        "name": "Turkmenistan",
+        "iso3": "TKM",
+        "total_budget": 229849113.0,
+        "total_expense": 253852970.0
+      },
+      {
+        "sdg_code": "3",
+        "name": "Sudan, Republic of the",
+        "iso3": "SDN",
+        "total_budget": 213963049.0,
+        "total_expense": 242477143.0
+      },
+      {
+        "sdg_code": "3",
+        "name": "Cuba",
+        "iso3": "CUB",
+        "total_budget": 213439882.0,
+        "total_expense": 36880247.0
+      },
+      {
+        "sdg_code": "3",
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "total_budget": 117718402.0,
+        "total_expense": 130339243.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "4",
+    "sdg_name": "Quality education",
+    "color": "bb1c2d",
+    "total_projects": 184.0,
+    "total_donors": 140.0,
+    "total_budget": 108675673.94,
+    "total_expense": 51418610.42,
+    "percentage": 1.59,
+    "target_details": [
+      {
+        "target_id": "4.1",
+        "description": "By 2030, ensure that all girls and boys complete free, equitable and quality primary and secondary education leading to relevant and effective learning outcomes",
+        "sdg_code": "4",
+        "target_budget": 24476247.9,
+        "target_expense": 12955544.6257,
+        "total_projects": 27,
+        "total_donors": 41
+      },
+      {
+        "target_id": "4.2",
+        "description": "By 2030, ensure that all girls and boys have access to quality early childhood development, care and pre-primary education so that they are ready for primary education",
+        "sdg_code": "4",
+        "target_budget": 1961798.5264,
+        "target_expense": 1283906.1318,
+        "total_projects": 9,
+        "total_donors": 10
+      },
+      {
+        "target_id": "4.3",
+        "description": "By 2030, ensure equal access for all women and men to affordable and quality technical, vocational and tertiary education, including university",
+        "sdg_code": "4",
+        "target_budget": 16001896.1707,
+        "target_expense": 7017646.1026,
+        "total_projects": 25,
+        "total_donors": 27
+      },
+      {
+        "target_id": "4.4",
+        "description": "By 2030, substantially increase the number of youth and adults who have relevant skills, including technical and vocational skills, for employment, decent jobs and entrepreneurship",
+        "sdg_code": "4",
+        "target_budget": 20561200.8483,
+        "target_expense": 9568480.3111,
+        "total_projects": 67,
+        "total_donors": 68
+      },
+      {
+        "target_id": "4.5",
+        "description": "By 2030, eliminate gender disparities in education and ensure equal access to all levels of education and vocational training for the vulnerable, including persons with disabilities, indigenous peoples and children in vulnerable situations",
+        "sdg_code": "4",
+        "target_budget": 11557553.4274,
+        "target_expense": 3554545.534,
+        "total_projects": 18,
+        "total_donors": 18
+      },
+      {
+        "target_id": "4.6",
+        "description": "By 2030, ensure that all youth and a substantial proportion of adults, both men and women, achieve literacy and numeracy",
+        "sdg_code": "4",
+        "target_budget": 214600.1,
+        "target_expense": -29078.5677,
+        "total_projects": 6,
+        "total_donors": 7
+      },
+      {
+        "target_id": "4.7",
+        "description": "By 2030, ensure that all learners acquire the knowledge and skills needed to promote sustainable development, including, among others, through education for sustainable development and sustainable lifestyles, human rights, gender equality, promotion of a culture of peace and non-violence, global citizenship and appreciation of cultural diversity and of culture’s contribution to sustainable development",
+        "sdg_code": "4",
+        "target_budget": 10008426.6905,
+        "target_expense": 5860562.4379,
+        "total_projects": 50,
+        "total_donors": 50
+      },
+      {
+        "target_id": "4.a",
+        "description": "Build and upgrade education facilities that are child, disability and gender sensitive and provide safe, non-violent, inclusive and effective learning environments for all",
+        "sdg_code": "4",
+        "target_budget": 17211413.2187,
+        "target_expense": 7318715.9902,
+        "total_projects": 28,
+        "total_donors": 37
+      },
+      {
+        "target_id": "4.b",
+        "description": "By 2020, substantially expand globally the number of scholarships available to developing countries, in particular least developed countries, small island developing States and African countries, for enrolment in higher education, including vocational training and information and communications technology, technical, engineering and scientific programmes, in developed countries and other developing countries",
+        "sdg_code": "4",
+        "target_budget": 814454.0202,
+        "target_expense": 328441.8801,
+        "total_projects": 4,
+        "total_donors": 5
+      },
+      {
+        "target_id": "4.c",
+        "description": "By 2030, substantially increase the supply of qualified teachers, including through international cooperation for teacher training in developing countries, especially least developed countries and small island developing States",
+        "sdg_code": "4",
+        "target_budget": 5868083.0355,
+        "target_expense": 3559845.9773,
+        "total_projects": 9,
+        "total_donors": 12
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "4",
+        "short_name": "GOVT",
+        "org_name": "PAN-GOVERNMENT",
+        "total_budget": 218586659.0,
+        "total_expense": 89150914.0
+      },
+      {
+        "sdg_code": "4",
+        "short_name": "ISDB",
+        "org_name": "ISLAMIC DEVELOPMENT BANK",
+        "total_budget": 94219989.0,
+        "total_expense": 55836370.0
+      },
+      {
+        "sdg_code": "4",
+        "short_name": "HON",
+        "org_name": "GOVERNMENT OF HONDURAS",
+        "total_budget": 82770040.0,
+        "total_expense": 24932032.0
+      },
+      {
+        "sdg_code": "4",
+        "short_name": "MFA NORWAY",
+        "org_name": "NOR - MINISTRY OF FOREIGN AFFAIRS",
+        "total_budget": 68632423.0,
+        "total_expense": 41962784.0
+      },
+      {
+        "sdg_code": "4",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 52293734.0,
+        "total_expense": 28217107.0
+      },
+      {
+        "sdg_code": "4",
+        "short_name": "MBRF",
+        "org_name": "Al Maktoum Foundation",
+        "total_budget": 50876371.0,
+        "total_expense": 35782201.0
+      },
+      {
+        "sdg_code": "4",
+        "short_name": "NORAD",
+        "org_name": "NORWEGIAN AGENCY FOR DEVELOPMENT COOPERATION",
+        "total_budget": 46268042.0,
+        "total_expense": 32668250.0
+      },
+      {
+        "sdg_code": "4",
+        "short_name": "KSRelief",
+        "org_name": "King Salman Humanitarian Aid Relief Centre",
+        "total_budget": 36968568.0,
+        "total_expense": 10184864.0
+      },
+      {
+        "sdg_code": "4",
+        "short_name": "GOB",
+        "org_name": "ARG-GOBIERNO",
+        "total_budget": 33228120.0,
+        "total_expense": 10764616.0
+      },
+      {
+        "sdg_code": "4",
+        "short_name": "ADB",
+        "org_name": "AFRICAN DEVELOPMENT BANK",
+        "total_budget": 31736147.0,
+        "total_expense": 18913178.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "4",
+        "name": "Panama",
+        "iso3": "PAN",
+        "total_budget": 218636659.0,
+        "total_expense": 89150914.0
+      },
+      {
+        "sdg_code": "4",
+        "name": "Prog for Palestinian People",
+        "iso3": "PAL",
+        "total_budget": 180609025.0,
+        "total_expense": 108359031.0
+      },
+      {
+        "sdg_code": "4",
+        "name": "Honduras",
+        "iso3": "HND",
+        "total_budget": 82770040.0,
+        "total_expense": 24932032.0
+      },
+      {
+        "sdg_code": "4",
+        "name": "Syria",
+        "iso3": "SYR",
+        "total_budget": 81436828.0,
+        "total_expense": 25427466.0
+      },
+      {
+        "sdg_code": "4",
+        "name": "Moldova, Republic of",
+        "iso3": "MDA",
+        "total_budget": 70592084.0,
+        "total_expense": 46751790.0
+      },
+      {
+        "sdg_code": "4",
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "total_budget": 51149230.0,
+        "total_expense": 23355270.0
+      },
+      {
+        "sdg_code": "4",
+        "name": "Reg Bur for Arab States",
+        "iso3": "H05",
+        "total_budget": 50876371.0,
+        "total_expense": 35782201.0
+      },
+      {
+        "sdg_code": "4",
+        "name": "Bangladesh",
+        "iso3": "BGD",
+        "total_budget": 38791579.0,
+        "total_expense": 17603791.0
+      },
+      {
+        "sdg_code": "4",
+        "name": "Sierra Leone",
+        "iso3": "SLE",
+        "total_budget": 35759308.0,
+        "total_expense": 15667841.0
+      },
+      {
+        "sdg_code": "4",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 33228120.0,
+        "total_expense": 10764616.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "5",
+    "sdg_name": "Gender equality",
+    "color": "ed3726",
+    "total_projects": 1011.0,
+    "total_donors": 409.0,
+    "total_budget": 393427581.42,
+    "total_expense": 228644066.42,
+    "percentage": 5.75,
+    "target_details": [
+      {
+        "target_id": "5.1",
+        "description": "End all forms of discrimination against all women and girls everywhere",
+        "sdg_code": "5",
+        "target_budget": 61120710.3512,
+        "target_expense": 39038623.0726,
+        "total_projects": 258,
+        "total_donors": 148
+      },
+      {
+        "target_id": "5.2",
+        "description": "Eliminate all forms of violence against all women and girls in the public and private spheres, including trafficking and sexual and other types of exploitation",
+        "sdg_code": "5",
+        "target_budget": 42452703.7712,
+        "target_expense": 26528617.3959,
+        "total_projects": 151,
+        "total_donors": 94
+      },
+      {
+        "target_id": "5.3",
+        "description": "Eliminate all harmful practices, such as child, early and forced marriage and female genital mutilation",
+        "sdg_code": "5",
+        "target_budget": 3226546.7256,
+        "target_expense": 2228339.2399,
+        "total_projects": 20,
+        "total_donors": 12
+      },
+      {
+        "target_id": "5.4",
+        "description": "Recognize and value unpaid care and domestic work through the provision of public services, infrastructure and social protection policies and the promotion of shared responsibility within the household and the family as nationally appropriate",
+        "sdg_code": "5",
+        "target_budget": 12120110.4095,
+        "target_expense": 8931911.9999,
+        "total_projects": 60,
+        "total_donors": 53
+      },
+      {
+        "target_id": "5.5",
+        "description": "Ensure women’s full and effective participation and equal opportunities for leadership at all levels of decision-making in political, economic and public life",
+        "sdg_code": "5",
+        "target_budget": 146185769.9119,
+        "target_expense": 90151133.9591,
+        "total_projects": 446,
+        "total_donors": 246
+      },
+      {
+        "target_id": "5.6",
+        "description": "Ensure universal access to sexual and reproductive health and reproductive rights as agreed in accordance with the Programme of Action of the International Conference on Population and Development and the Beijing Platform for Action and the outcome documents of their review conferences",
+        "sdg_code": "5",
+        "target_budget": 58632080.1054,
+        "target_expense": 23520136.0187,
+        "total_projects": 22,
+        "total_donors": 15
+      },
+      {
+        "target_id": "5.a",
+        "description": "Undertake reforms to give women equal rights to economic resources, as well as access to ownership and control over land and other forms of property, financial services, inheritance and natural resources, in accordance with national laws",
+        "sdg_code": "5",
+        "target_budget": 26514810.1932,
+        "target_expense": 14881291.3516,
+        "total_projects": 106,
+        "total_donors": 71
+      },
+      {
+        "target_id": "5.b",
+        "description": "Enhance the use of enabling technology, in particular information and communications technology, to promote the empowerment of women",
+        "sdg_code": "5",
+        "target_budget": 22961765.0,
+        "target_expense": 12037142.9376,
+        "total_projects": 65,
+        "total_donors": 46
+      },
+      {
+        "target_id": "5.c",
+        "description": "Adopt and strengthen sound policies and enforceable legislation for the promotion of gender equality and the empowerment of all women and girls at all levels",
+        "sdg_code": "5",
+        "target_budget": 20213084.947,
+        "target_expense": 11326870.4479,
+        "total_projects": 121,
+        "total_donors": 79
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "5",
+        "short_name": "GOB",
+        "org_name": "ARG-GOBIERNO",
+        "total_budget": 795252550.0,
+        "total_expense": 118008176.0
+      },
+      {
+        "sdg_code": "5",
+        "short_name": "KFW",
+        "org_name": "KREDITANSTALT FUR WIEDERAUFBAU",
+        "total_budget": 353524122.0,
+        "total_expense": 210694907.0
+      },
+      {
+        "sdg_code": "5",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 346930286.0,
+        "total_expense": 232419742.0
+      },
+      {
+        "sdg_code": "5",
+        "short_name": "GVT",
+        "org_name": "HAI-GOVERNMENT OF HAITI",
+        "total_budget": 320592544.0,
+        "total_expense": 265733579.0
+      },
+      {
+        "sdg_code": "5",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 303174620.0,
+        "total_expense": 219930096.0
+      },
+      {
+        "sdg_code": "5",
+        "short_name": "GOVT",
+        "org_name": "PAN-GOVERNMENT",
+        "total_budget": 264897592.0,
+        "total_expense": 147129824.0
+      },
+      {
+        "sdg_code": "5",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 203984581.0,
+        "total_expense": 99340946.0
+      },
+      {
+        "sdg_code": "5",
+        "short_name": "KOICA",
+        "org_name": "KOREA INTERN. COOPERATION AGENCY",
+        "total_budget": 145308988.0,
+        "total_expense": 88445026.0
+      },
+      {
+        "sdg_code": "5",
+        "short_name": "DFATD",
+        "org_name": "Dept of Forgn Afrs Trade & Dev",
+        "total_budget": 134887202.0,
+        "total_expense": 80744556.0
+      },
+      {
+        "sdg_code": "5",
+        "short_name": "GFATM",
+        "org_name": "The Global Fund to Fight AIDS, Tuberculosis and Malaria",
+        "total_budget": 116568097.0,
+        "total_expense": 92144205.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "5",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 796195934.0,
+        "total_expense": 118021508.0
+      },
+      {
+        "sdg_code": "5",
+        "name": "Haiti",
+        "iso3": "HTI",
+        "total_budget": 388790836.0,
+        "total_expense": 315522598.0
+      },
+      {
+        "sdg_code": "5",
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "total_budget": 350249724.0,
+        "total_expense": 196939936.0
+      },
+      {
+        "sdg_code": "5",
+        "name": "Panama",
+        "iso3": "PAN",
+        "total_budget": 281420362.0,
+        "total_expense": 159065826.0
+      },
+      {
+        "sdg_code": "5",
+        "name": "Regional Center - Addis Ababa",
+        "iso3": "R12",
+        "total_budget": 196700263.0,
+        "total_expense": 128034405.0
+      },
+      {
+        "sdg_code": "5",
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "total_budget": 185547763.0,
+        "total_expense": 89369511.0
+      },
+      {
+        "sdg_code": "5",
+        "name": "Colombia",
+        "iso3": "COL",
+        "total_budget": 176756726.0,
+        "total_expense": 125233054.0
+      },
+      {
+        "sdg_code": "5",
+        "name": "Prog for Palestinian People",
+        "iso3": "PAL",
+        "total_budget": 171081629.0,
+        "total_expense": 134577922.0
+      },
+      {
+        "sdg_code": "5",
+        "name": "Brazil",
+        "iso3": "BRA",
+        "total_budget": 166521304.0,
+        "total_expense": 99134951.0
+      },
+      {
+        "sdg_code": "5",
+        "name": "India",
+        "iso3": "IND",
+        "total_budget": 150407790.0,
+        "total_expense": 89343532.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "6",
+    "sdg_name": "Clean water and sanitation",
+    "color": "00a5d4",
+    "total_projects": 158.0,
+    "total_donors": 106.0,
+    "total_budget": 123820893.7,
+    "total_expense": 65223532.96,
+    "percentage": 1.81,
+    "target_details": [
+      {
+        "target_id": "6.1",
+        "description": "By 2030, achieve universal and equitable access to safe and affordable drinking water for all",
+        "sdg_code": "6",
+        "target_budget": 27765612.1419,
+        "target_expense": 14550240.2934,
+        "total_projects": 45,
+        "total_donors": 51
+      },
+      {
+        "target_id": "6.2",
+        "description": "By 2030, achieve access to adequate and equitable sanitation and hygiene for all and end open defecation, paying special attention to the needs of women and girls and those in vulnerable situations",
+        "sdg_code": "6",
+        "target_budget": 17193543.9956,
+        "target_expense": 11052037.5986,
+        "total_projects": 26,
+        "total_donors": 35
+      },
+      {
+        "target_id": "6.3",
+        "description": "By 2030, improve water quality by reducing pollution, eliminating dumping and minimizing release of hazardous chemicals and materials, halving the proportion of untreated wastewater and substantially increasing recycling and safe reuse globally",
+        "sdg_code": "6",
+        "target_budget": 27461087.7608,
+        "target_expense": 14486834.0372,
+        "total_projects": 27,
+        "total_donors": 30
+      },
+      {
+        "target_id": "6.4",
+        "description": "By 2030, substantially increase water-use efficiency across all sectors and ensure sustainable withdrawals and supply of freshwater to address water scarcity and substantially reduce the number of people suffering from water scarcity",
+        "sdg_code": "6",
+        "target_budget": 14317295.4031,
+        "target_expense": 7850086.259,
+        "total_projects": 21,
+        "total_donors": 29
+      },
+      {
+        "target_id": "6.5",
+        "description": "By 2030, implement integrated water resources management at all levels, including through transboundary cooperation as appropriate",
+        "sdg_code": "6",
+        "target_budget": 25525211.2119,
+        "target_expense": 11517300.8296,
+        "total_projects": 31,
+        "total_donors": 25
+      },
+      {
+        "target_id": "6.6",
+        "description": "By 2020, protect and restore water-related ecosystems, including mountains, forests, wetlands, rivers, aquifers and lakes",
+        "sdg_code": "6",
+        "target_budget": 5290476.9709,
+        "target_expense": 2502941.2956,
+        "total_projects": 20,
+        "total_donors": 16
+      },
+      {
+        "target_id": "6.a",
+        "description": "By 2030, expand international cooperation and capacity-building support to developing countries in water- and sanitation-related activities and programmes, including water harvesting, desalination, water efficiency, wastewater treatment, recycling and reuse technologies",
+        "sdg_code": "6",
+        "target_budget": 432553.407,
+        "target_expense": 47988.534,
+        "total_projects": 4,
+        "total_donors": 3
+      },
+      {
+        "target_id": "6.b",
+        "description": "Support and strengthen the participation of local communities in improving water and sanitation management",
+        "sdg_code": "6",
+        "target_budget": 5835112.8118,
+        "target_expense": 3216104.1081,
+        "total_projects": 26,
+        "total_donors": 33
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "6",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 185562332.0,
+        "total_expense": 77891966.0
+      },
+      {
+        "sdg_code": "6",
+        "short_name": "KFW",
+        "org_name": "KREDITANSTALT FUR WIEDERAUFBAU",
+        "total_budget": 182517626.0,
+        "total_expense": 103983708.0
+      },
+      {
+        "sdg_code": "6",
+        "short_name": "JPN",
+        "org_name": "GOVERNMENT OF JAPAN",
+        "total_budget": 121984099.0,
+        "total_expense": 92391245.0
+      },
+      {
+        "sdg_code": "6",
+        "short_name": "SAU",
+        "org_name": "GOVERNMENT OF SAUDI ARABIA",
+        "total_budget": 76318674.0,
+        "total_expense": 43581858.0
+      },
+      {
+        "sdg_code": "6",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 72988314.0,
+        "total_expense": 42382094.0
+      },
+      {
+        "sdg_code": "6",
+        "short_name": "NET",
+        "org_name": "GOVERNMENT OF NETHERLANDS",
+        "total_budget": 71259580.0,
+        "total_expense": 38009364.0
+      },
+      {
+        "sdg_code": "6",
+        "short_name": "GCF",
+        "org_name": "GREEN CLIMATE FUND",
+        "total_budget": 70573216.0,
+        "total_expense": 53110068.0
+      },
+      {
+        "sdg_code": "6",
+        "short_name": "KSRelief",
+        "org_name": "King Salman Humanitarian Aid Relief Centre",
+        "total_budget": 69906182.0,
+        "total_expense": 42068994.0
+      },
+      {
+        "sdg_code": "6",
+        "short_name": "URU-MVOT",
+        "org_name": "URU-Min Vivienda O Territorial",
+        "total_budget": 57975390.0,
+        "total_expense": 54652320.0
+      },
+      {
+        "sdg_code": "6",
+        "short_name": "GAB",
+        "org_name": "GOVERNMENT OF GABON",
+        "total_budget": 57569089.0,
+        "total_expense": 15589591.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "6",
+        "name": "Prog for Palestinian People",
+        "iso3": "PAL",
+        "total_budget": 213682069.0,
+        "total_expense": 121758088.0
+      },
+      {
+        "sdg_code": "6",
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "total_budget": 142944571.0,
+        "total_expense": 80259664.0
+      },
+      {
+        "sdg_code": "6",
+        "name": "Sudan, Republic of the",
+        "iso3": "SDN",
+        "total_budget": 101286018.0,
+        "total_expense": 65182410.0
+      },
+      {
+        "sdg_code": "6",
+        "name": "Uruguay",
+        "iso3": "URY",
+        "total_budget": 84632048.0,
+        "total_expense": 73754810.0
+      },
+      {
+        "sdg_code": "6",
+        "name": "Saudi Arabia",
+        "iso3": "SAU",
+        "total_budget": 73915378.0,
+        "total_expense": 42178954.0
+      },
+      {
+        "sdg_code": "6",
+        "name": "Comoros",
+        "iso3": "COM",
+        "total_budget": 67636746.0,
+        "total_expense": 50399712.0
+      },
+      {
+        "sdg_code": "6",
+        "name": "Syria",
+        "iso3": "SYR",
+        "total_budget": 59462080.0,
+        "total_expense": 20397376.0
+      },
+      {
+        "sdg_code": "6",
+        "name": "Gabon",
+        "iso3": "GAB",
+        "total_budget": 58976902.0,
+        "total_expense": 16153030.0
+      },
+      {
+        "sdg_code": "6",
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "total_budget": 47074592.0,
+        "total_expense": 43262516.0
+      },
+      {
+        "sdg_code": "6",
+        "name": "Afghanistan",
+        "iso3": "AFG",
+        "total_budget": 41023180.0,
+        "total_expense": 38467236.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "7",
+    "sdg_name": "Affordable and clean energy",
+    "color": "fdae14",
+    "total_projects": 368.0,
+    "total_donors": 164.0,
+    "total_budget": 285106554.24,
+    "total_expense": 155858862.23,
+    "percentage": 4.17,
+    "target_details": [
+      {
+        "target_id": "7.1",
+        "description": "By 2030, ensure universal access to affordable, reliable and modern energy services",
+        "sdg_code": "7",
+        "target_budget": 202057666.5766,
+        "target_expense": 111425742.4661,
+        "total_projects": 232,
+        "total_donors": 121
+      },
+      {
+        "target_id": "7.2",
+        "description": "By 2030, increase substantially the share of renewable energy in the global energy mix",
+        "sdg_code": "7",
+        "target_budget": 30732056.4856,
+        "target_expense": 14424255.2476,
+        "total_projects": 94,
+        "total_donors": 61
+      },
+      {
+        "target_id": "7.3",
+        "description": "By 2030, double the global rate of improvement in energy efficiency",
+        "sdg_code": "7",
+        "target_budget": 13479871.2459,
+        "target_expense": 7317193.1551,
+        "total_projects": 42,
+        "total_donors": 27
+      },
+      {
+        "target_id": "7.a",
+        "description": "By 2030, enhance international cooperation to facilitate access to clean energy research and technology, including renewable energy, energy efficiency and advanced and cleaner fossil-fuel technology, and promote investment in energy infrastructure and clean energy technology",
+        "sdg_code": "7",
+        "target_budget": 16092794.7528,
+        "target_expense": 9692684.3434,
+        "total_projects": 52,
+        "total_donors": 37
+      },
+      {
+        "target_id": "7.b",
+        "description": "By 2030, expand infrastructure and upgrade technology for supplying modern and sustainable energy services for all in developing countries, in particular least developed countries, small island developing States and landlocked developing countries, in accordance with their respective programmes of support",
+        "sdg_code": "7",
+        "target_budget": 22744165.1784,
+        "target_expense": 12998987.015,
+        "total_projects": 55,
+        "total_donors": 32
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "7",
+        "short_name": "NORAD",
+        "org_name": "NORWEGIAN AGENCY FOR DEVELOPMENT COOPERATION",
+        "total_budget": 468962890.0,
+        "total_expense": 337091855.0
+      },
+      {
+        "sdg_code": "7",
+        "short_name": "ZAI",
+        "org_name": "GOVERNMENT OF DEM REPUBLIC OF THE CONGO",
+        "total_budget": 280913400.0,
+        "total_expense": 32256010.0
+      },
+      {
+        "sdg_code": "7",
+        "short_name": "SIDA",
+        "org_name": "SWEDISH INTERNATIONAL DEVELOPMENT COOPERATION (SIDA)",
+        "total_budget": 271935310.0,
+        "total_expense": 84907543.0
+      },
+      {
+        "sdg_code": "7",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 239834010.0,
+        "total_expense": 164919229.0
+      },
+      {
+        "sdg_code": "7",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 197152846.0,
+        "total_expense": 101319867.0
+      },
+      {
+        "sdg_code": "7",
+        "short_name": "JPN",
+        "org_name": "GOVERNMENT OF JAPAN",
+        "total_budget": 147879674.0,
+        "total_expense": 109944474.0
+      },
+      {
+        "sdg_code": "7",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 94961022.0,
+        "total_expense": 71093188.0
+      },
+      {
+        "sdg_code": "7",
+        "short_name": "MFA NORWAY",
+        "org_name": "NOR - MINISTRY OF FOREIGN AFFAIRS",
+        "total_budget": 86422494.0,
+        "total_expense": 44392238.0
+      },
+      {
+        "sdg_code": "7",
+        "short_name": "GCF",
+        "org_name": "GREEN CLIMATE FUND",
+        "total_budget": 81811227.0,
+        "total_expense": 65985292.0
+      },
+      {
+        "sdg_code": "7",
+        "short_name": "KFW",
+        "org_name": "KREDITANSTALT FUR WIEDERAUFBAU",
+        "total_budget": 70854087.0,
+        "total_expense": 71310870.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "7",
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "total_budget": 989672467.0,
+        "total_expense": 626663134.0
+      },
+      {
+        "sdg_code": "7",
+        "name": "Democratic Republic of Congo",
+        "iso3": "COD",
+        "total_budget": 350305018.0,
+        "total_expense": 118978716.0
+      },
+      {
+        "sdg_code": "7",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 216973273.0,
+        "total_expense": 104260960.0
+      },
+      {
+        "sdg_code": "7",
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "total_budget": 108128389.0,
+        "total_expense": 55131339.0
+      },
+      {
+        "sdg_code": "7",
+        "name": "Afghanistan",
+        "iso3": "AFG",
+        "total_budget": 68754147.0,
+        "total_expense": 80631396.0
+      },
+      {
+        "sdg_code": "7",
+        "name": "Prog for Palestinian People",
+        "iso3": "PAL",
+        "total_budget": 58818892.0,
+        "total_expense": 35087447.0
+      },
+      {
+        "sdg_code": "7",
+        "name": "Gabon",
+        "iso3": "GAB",
+        "total_budget": 55692598.0,
+        "total_expense": 7491454.0
+      },
+      {
+        "sdg_code": "7",
+        "name": "Mozambique",
+        "iso3": "MOZ",
+        "total_budget": 50889471.0,
+        "total_expense": 78918394.0
+      },
+      {
+        "sdg_code": "7",
+        "name": "Zimbabwe",
+        "iso3": "ZWE",
+        "total_budget": 49586195.0,
+        "total_expense": 39906353.0
+      },
+      {
+        "sdg_code": "7",
+        "name": "Moldova, Republic of",
+        "iso3": "MDA",
+        "total_budget": 45673256.0,
+        "total_expense": 27852680.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "8",
+    "sdg_name": "Decent work and economic growth",
+    "color": "841731",
+    "total_projects": 621.0,
+    "total_donors": 264.0,
+    "total_budget": 317242978.07,
+    "total_expense": 162272661.0,
+    "percentage": 4.64,
+    "target_details": [
+      {
+        "target_id": "8.1",
+        "description": "Sustain per capita economic growth in accordance with national circumstances and, in particular, at least 7 per cent gross domestic product growth per annum in the least developed countries",
+        "sdg_code": "8",
+        "target_budget": 27513919.4554,
+        "target_expense": 12843128.1702,
+        "total_projects": 70,
+        "total_donors": 66
+      },
+      {
+        "target_id": "8.2",
+        "description": "Achieve higher levels of economic productivity through diversification, technological upgrading and innovation, including through a focus on high-value added and labour-intensive sectors",
+        "sdg_code": "8",
+        "target_budget": 61003021.7956,
+        "target_expense": 29607360.289,
+        "total_projects": 153,
+        "total_donors": 104
+      },
+      {
+        "target_id": "8.3",
+        "description": "Promote development-oriented policies that support productive activities, decent job creation, entrepreneurship, creativity and innovation, and encourage the formalization and growth of micro-, small- and medium-sized enterprises, including through access to financial services",
+        "sdg_code": "8",
+        "target_budget": 109563988.5691,
+        "target_expense": 50408875.8486,
+        "total_projects": 322,
+        "total_donors": 169
+      },
+      {
+        "target_id": "8.4",
+        "description": "Improve progressively, through 2030, global resource efficiency in consumption and production and endeavour to decouple economic growth from environmental degradation, in accordance with the 10‑Year Framework of Programmes on Sustainable Consumption and Production, with developed countries taking the lead",
+        "sdg_code": "8",
+        "target_budget": 10531203.0756,
+        "target_expense": 5708594.6493,
+        "total_projects": 27,
+        "total_donors": 25
+      },
+      {
+        "target_id": "8.5",
+        "description": "By 2030, achieve full and productive employment and decent work for all women and men, including for young people and persons with disabilities, and equal pay for work of equal value",
+        "sdg_code": "8",
+        "target_budget": 87515721.6385,
+        "target_expense": 49481650.6457,
+        "total_projects": 159,
+        "total_donors": 111
+      },
+      {
+        "target_id": "8.6",
+        "description": "By 2020, substantially reduce the proportion of youth not in employment, education or training",
+        "sdg_code": "8",
+        "target_budget": 10323192.7738,
+        "target_expense": 6747384.3444,
+        "total_projects": 51,
+        "total_donors": 46
+      },
+      {
+        "target_id": "8.7",
+        "description": "Take immediate and effective measures to eradicate forced labour, end modern slavery and human trafficking and secure the prohibition and elimination of the worst forms of child labour, including recruitment and use of child soldiers, and by 2025 end child labour in all its forms",
+        "sdg_code": "8",
+        "target_budget": 822531.2959,
+        "target_expense": 703110.8262,
+        "total_projects": 4,
+        "total_donors": 9
+      },
+      {
+        "target_id": "8.8",
+        "description": "Protect labour rights and promote safe and secure working environments for all workers, including migrant workers, in particular women migrants, and those in precarious employment",
+        "sdg_code": "8",
+        "target_budget": 6213378.656,
+        "target_expense": 4482247.3403,
+        "total_projects": 7,
+        "total_donors": 7
+      },
+      {
+        "target_id": "8.9",
+        "description": "By 2030, devise and implement policies to promote sustainable tourism that creates jobs and promotes local culture and products",
+        "sdg_code": "8",
+        "target_budget": 2998641.4376,
+        "target_expense": 1977989.6698,
+        "total_projects": 23,
+        "total_donors": 16
+      },
+      {
+        "target_id": "8.a",
+        "description": "Increase Aid for Trade support for developing countries, in particular least developed countries, including through the Enhanced Integrated Framework for Trade-related Technical Assistance to Least Developed Countries",
+        "sdg_code": "8",
+        "target_budget": 703566.5225,
+        "target_expense": 276033.9063,
+        "total_projects": 3,
+        "total_donors": 3
+      },
+      {
+        "target_id": "8.b",
+        "description": "By 2020, develop and operationalize a global strategy for youth employment and implement the Global Jobs Pact of the International Labour Organization",
+        "sdg_code": "8",
+        "target_budget": 53812.8533,
+        "target_expense": 36285.3109,
+        "total_projects": 1,
+        "total_donors": 3
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "8",
+        "short_name": "KFW",
+        "org_name": "KREDITANSTALT FUR WIEDERAUFBAU",
+        "total_budget": 418497085.0,
+        "total_expense": 230235033.0
+      },
+      {
+        "sdg_code": "8",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 409563888.0,
+        "total_expense": 191409051.0
+      },
+      {
+        "sdg_code": "8",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 308765425.0,
+        "total_expense": 256032431.0
+      },
+      {
+        "sdg_code": "8",
+        "short_name": "GOVT",
+        "org_name": "PAN-GOVERNMENT",
+        "total_budget": 243039011.0,
+        "total_expense": 106181240.0
+      },
+      {
+        "sdg_code": "8",
+        "short_name": "GOB",
+        "org_name": "ARG-GOBIERNO",
+        "total_budget": 171020539.0,
+        "total_expense": 14205998.0
+      },
+      {
+        "sdg_code": "8",
+        "short_name": "KOICA",
+        "org_name": "KOREA INTERN. COOPERATION AGENCY",
+        "total_budget": 131991589.0,
+        "total_expense": 73016648.0
+      },
+      {
+        "sdg_code": "8",
+        "short_name": "MFA NORWAY",
+        "org_name": "NOR - MINISTRY OF FOREIGN AFFAIRS",
+        "total_budget": 119959053.0,
+        "total_expense": 78512891.0
+      },
+      {
+        "sdg_code": "8",
+        "short_name": "JPN",
+        "org_name": "GOVERNMENT OF JAPAN",
+        "total_budget": 114282291.0,
+        "total_expense": 102092171.0
+      },
+      {
+        "sdg_code": "8",
+        "short_name": "DFATD",
+        "org_name": "Dept of Forgn Afrs Trade & Dev",
+        "total_budget": 99333100.0,
+        "total_expense": 56838521.0
+      },
+      {
+        "sdg_code": "8",
+        "short_name": "ITA MAE",
+        "org_name": "Italian Min. for Foreign Affairs",
+        "total_budget": 96202662.0,
+        "total_expense": 42371109.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "8",
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "total_budget": 327946997.0,
+        "total_expense": 167067003.0
+      },
+      {
+        "sdg_code": "8",
+        "name": "Panama",
+        "iso3": "PAN",
+        "total_budget": 243361005.0,
+        "total_expense": 106363556.0
+      },
+      {
+        "sdg_code": "8",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 191073067.0,
+        "total_expense": 20875796.0
+      },
+      {
+        "sdg_code": "8",
+        "name": "Prog for Palestinian People",
+        "iso3": "PAL",
+        "total_budget": 179329002.0,
+        "total_expense": 141622303.0
+      },
+      {
+        "sdg_code": "8",
+        "name": "Ethiopia",
+        "iso3": "ETH",
+        "total_budget": 148362185.0,
+        "total_expense": 71669713.0
+      },
+      {
+        "sdg_code": "8",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 141819028.0,
+        "total_expense": 73942301.0
+      },
+      {
+        "sdg_code": "8",
+        "name": "Syria",
+        "iso3": "SYR",
+        "total_budget": 116211288.0,
+        "total_expense": 66507493.0
+      },
+      {
+        "sdg_code": "8",
+        "name": "Turkiye",
+        "iso3": "TUR",
+        "total_budget": 112811437.0,
+        "total_expense": 63543527.0
+      },
+      {
+        "sdg_code": "8",
+        "name": "Libya",
+        "iso3": "LBY",
+        "total_budget": 104533620.0,
+        "total_expense": 68701114.0
+      },
+      {
+        "sdg_code": "8",
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "total_budget": 102139103.0,
+        "total_expense": 75615447.0
+      }
+    ]
+  },
+  {
+    "sdg_code": "9",
+    "sdg_name": "Industry, innovation and infrastructure",
+    "color": "f16121",
+    "total_projects": 393.0,
+    "total_donors": 181.0,
+    "total_budget": 291348339.15,
+    "total_expense": 157742240.29,
+    "percentage": 4.26,
+    "target_details": [
+      {
+        "target_id": "9.1",
+        "description": "Develop quality, reliable, sustainable and resilient infrastructure, including regional and trans-border infrastructure, to support economic development and human well-being, with a focus on affordable and equitable access for all",
+        "sdg_code": "9",
+        "target_budget": 80052198.6894,
+        "target_expense": 42969116.4412,
+        "total_projects": 122,
+        "total_donors": 89
+      },
+      {
+        "target_id": "9.2",
+        "description": "Promote inclusive and sustainable industrialization and, by 2030, significantly raise industry’s share of employment and gross domestic product, in line with national circumstances, and double its share in least developed countries",
+        "sdg_code": "9",
+        "target_budget": 7711602.0578,
+        "target_expense": 4679736.3506,
+        "total_projects": 16,
+        "total_donors": 20
+      },
+      {
+        "target_id": "9.3",
+        "description": "Increase the access of small-scale industrial and other enterprises, in particular in developing countries, to financial services, including affordable credit, and their integration into value chains and markets",
+        "sdg_code": "9",
+        "target_budget": 19160095.9319,
+        "target_expense": 9253220.2939,
+        "total_projects": 68,
+        "total_donors": 60
+      },
+      {
+        "target_id": "9.4",
+        "description": "By 2030, upgrade infrastructure and retrofit industries to make them sustainable, with increased resource-use efficiency and greater adoption of clean and environmentally sound technologies and industrial processes, with all countries taking action in accordance with their respective capabilities",
+        "sdg_code": "9",
+        "target_budget": 121753270.3592,
+        "target_expense": 72955091.7242,
+        "total_projects": 123,
+        "total_donors": 62
+      },
+      {
+        "target_id": "9.5",
+        "description": "Enhance scientific research, upgrade the technological capabilities of industrial sectors in all countries, in particular developing countries, including, by 2030, encouraging innovation and substantially increasing the number of research and development workers per 1 million people and public and private research and development spending",
+        "sdg_code": "9",
+        "target_budget": 11632268.0248,
+        "target_expense": 5149492.848,
+        "total_projects": 43,
+        "total_donors": 41
+      },
+      {
+        "target_id": "9.a",
+        "description": "Facilitate sustainable and resilient infrastructure development in developing countries through enhanced financial, technological and technical support to African countries, least developed countries, landlocked developing countries and small island developing States",
+        "sdg_code": "9",
+        "target_budget": 9341134.1629,
+        "target_expense": 6232793.3962,
+        "total_projects": 21,
+        "total_donors": 19
+      },
+      {
+        "target_id": "9.b",
+        "description": "Support domestic technology development, research and innovation in developing countries, including by ensuring a conducive policy environment for, inter alia, industrial diversification and value addition to commodities",
+        "sdg_code": "9",
+        "target_budget": 23415675.5452,
+        "target_expense": 6445838.3372,
+        "total_projects": 52,
+        "total_donors": 47
+      },
+      {
+        "target_id": "9.c",
+        "description": "Significantly increase access to information and communications technology and strive to provide universal and affordable access to the Internet in least developed countries by 2020",
+        "sdg_code": "9",
+        "target_budget": 18282094.3837,
+        "target_expense": 10056950.9008,
+        "total_projects": 28,
+        "total_donors": 27
+      }
+    ],
+    "top_donors": [
+      {
+        "sdg_code": "9",
+        "short_name": "NORAD",
+        "org_name": "NORWEGIAN AGENCY FOR DEVELOPMENT COOPERATION",
+        "total_budget": 470303511.0,
+        "total_expense": 338846339.0
+      },
+      {
+        "sdg_code": "9",
+        "short_name": "EUCOMM",
+        "org_name": "EUROPEAN COMMISSION",
+        "total_budget": 277352354.0,
+        "total_expense": 182425672.0
+      },
+      {
+        "sdg_code": "9",
+        "short_name": "SIDA",
+        "org_name": "SWEDISH INTERNATIONAL DEVELOPMENT COOPERATION (SIDA)",
+        "total_budget": 234898634.0,
+        "total_expense": 75215940.0
+      },
+      {
+        "sdg_code": "9",
+        "short_name": "UNDP",
+        "org_name": "UNITED NATIONS DEVELOPMENT PROGRAMME",
+        "total_budget": 200631186.0,
+        "total_expense": 148954866.0
+      },
+      {
+        "sdg_code": "9",
+        "short_name": "Serbia",
+        "org_name": "Government of Serbia",
+        "total_budget": 197361159.0,
+        "total_expense": 120031745.0
+      },
+      {
+        "sdg_code": "9",
+        "short_name": "KFW",
+        "org_name": "KREDITANSTALT FUR WIEDERAUFBAU",
+        "total_budget": 169616206.0,
+        "total_expense": 87596729.0
+      },
+      {
+        "sdg_code": "9",
+        "short_name": "JPN",
+        "org_name": "GOVERNMENT OF JAPAN",
+        "total_budget": 139232096.0,
+        "total_expense": 113926253.0
+      },
+      {
+        "sdg_code": "9",
+        "short_name": "GEFTrustee",
+        "org_name": "Global Environment Fund Truste",
+        "total_budget": 137279489.0,
+        "total_expense": 53485926.0
+      },
+      {
+        "sdg_code": "9",
+        "short_name": "CABEI",
+        "org_name": "CENTRAL AMER BANK FOR EOCNOMIC INTEGRATION",
+        "total_budget": 128646140.0,
+        "total_expense": 0.0
+      },
+      {
+        "sdg_code": "9",
+        "short_name": "GAB",
+        "org_name": "GOVERNMENT OF GABON",
+        "total_budget": 113261687.0,
+        "total_expense": 23081045.0
+      }
+    ],
+    "top_recipients": [
+      {
+        "sdg_code": "9",
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "total_budget": 943205309.0,
+        "total_expense": 597038679.0
+      },
+      {
+        "sdg_code": "9",
+        "name": "Serbia",
+        "iso3": "SRB",
+        "total_budget": 239933404.0,
+        "total_expense": 145273175.0
+      },
+      {
+        "sdg_code": "9",
+        "name": "Cuba",
+        "iso3": "CUB",
+        "total_budget": 228834320.0,
+        "total_expense": 32646436.0
+      },
+      {
+        "sdg_code": "9",
+        "name": "Prog for Palestinian People",
+        "iso3": "PAL",
+        "total_budget": 157059977.0,
+        "total_expense": 129676028.0
+      },
+      {
+        "sdg_code": "9",
+        "name": "Gabon",
+        "iso3": "GAB",
+        "total_budget": 127661833.0,
+        "total_expense": 34241203.0
+      },
+      {
+        "sdg_code": "9",
+        "name": "Mozambique",
+        "iso3": "MOZ",
+        "total_budget": 119356061.0,
+        "total_expense": 133127207.0
+      },
+      {
+        "sdg_code": "9",
+        "name": "Bureau Policy & Prog Support",
+        "iso3": "H70",
+        "total_budget": 114540540.0,
+        "total_expense": 68572628.0
+      },
+      {
+        "sdg_code": "9",
+        "name": "Yemen",
+        "iso3": "YEM",
+        "total_budget": 90446377.0,
+        "total_expense": 12285160.0
+      },
+      {
+        "sdg_code": "9",
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "total_budget": 74015841.0,
+        "total_expense": 45558566.0
+      },
+      {
+        "sdg_code": "9",
+        "name": "Argentina",
+        "iso3": "ARG",
+        "total_budget": 66335835.0,
+        "total_expense": 11914700.0
+      }
+    ]
+  }
+]
